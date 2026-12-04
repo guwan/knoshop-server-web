@@ -1,1 +1,24 @@
-IyBrbm9zaG9wLXNlcnZlci13ZWIKCmtub3Nob3Atc2VydmVyIOS4reWPsOeahOi/kOiQpeWQjuWPsO+8iOWbm+S4quS7k+W6k+S5i+S4gO+8ie+8jFZpdGUgNyArIFJlYWN0IDE5ICsgYW50ZCA2ICsgUHJvQ29tcG9uZW50c+OAggoK6aG16Z2i77yaT1Mg55+p6Zi144CB6L2v5Lu25LiO54mI5pys44CB5pyN5Yqh5YyF57yW5o6S44CB6ISa5pys566h55CG44CB6Kej5p6Q5rWL6K+V5Y+w44CB5a6h6K6h5pel5b+X44CCCgojIyDlvIDlj5EKCmBgYGJhc2gKcG5wbSBpbnN0YWxsCnBucG0gZGV2ICAgICAgICAgICMgaHR0cDovL2xvY2FsaG9zdDo1MTc077yML2FwaS92MSDku6PnkIbliLAgaHR0cDovL2xvY2FsaG9zdDo4MDgxCmBgYAoK6buY6K6k6LSm5Y+35p2l6IeqIGtub3Nob3Atc2VydmVyIOeahCBgS1NIT1BfQURNSU5fVVNFUi9LU0hPUF9BRE1JTl9QQVNTV09SRGDjgIIKCiMjIOaehOW7ugoKYGBgYmFzaApwbnBtIGJ1aWxkICAgICAgICAjIHRzYyAtLW5vRW1pdCAmJiB2aXRlIGJ1aWxkIOKGkiBkaXN0LwpgYGAKCiMjIExpY2Vuc2UKCkFwYWNoZS0yLjAK
+# knoshop-server-web
+
+knoshop-server 中台的运营后台（四个仓库之一），Vite 7 + React 19 + antd 6 + ProComponents。
+
+页面：中台总览、OS 矩阵、软件与版本、服务包编排、脚本管理、解析测试台、审计日志。
+
+## 开发
+
+```bash
+pnpm install
+pnpm dev          # http://localhost:5174，/api/v1 代理到 http://localhost:8081
+```
+
+默认账号来自 knoshop-server 的 `KSHOP_ADMIN_USER/KSHOP_ADMIN_PASSWORD`。
+
+## 构建
+
+```bash
+pnpm build        # tsc --noEmit && vite build → dist/
+```
+
+## License
+
+Apache-2.0

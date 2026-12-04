@@ -1,1 +1,48 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IEFwcCwgQnV0dG9uLCBDYXJkLCBGb3JtLCBJbnB1dCwgU3BhY2UgfSBmcm9tICdhbnRkJzsKaW1wb3J0IHsgUGFnZUNvbnRhaW5lciB9IGZyb20gJ0BhbnQtZGVzaWduL3Byby1jb21wb25lbnRzJzsKaW1wb3J0IHsgYWRtaW5BcGkgfSBmcm9tICcuLi8uLi9zZXJ2aWNlcy9hcGknOwoKZXhwb3J0IGZ1bmN0aW9uIFJlc29sdmVUZXN0UGFnZSgpIHsKICBjb25zdCB7IG1lc3NhZ2UgfSA9IEFwcC51c2VBcHAoKTsKICBjb25zdCBbcmVzdWx0LCBzZXRSZXN1bHRdID0gdXNlU3RhdGU8dW5rbm93bj4oKTsKICBjb25zdCBbYnVzeSwgc2V0QnVzeV0gPSB1c2VTdGF0ZShmYWxzZSk7CgogIHJldHVybiAoCiAgICA8UGFnZUNvbnRhaW5lciBoZWFkZXI9e3sgdGl0bGU6ICfop6PmnpDmtYvor5Xlj7AnIH19IGNvbnRlbnQ9IuS4jueUn+S6p+S9v+eUqOWQjOS4gOWll+ino+aekOacjeWKoeS7o+egge+8jOWJjeerr+S4jeWBmuaooeaLnyI+CiAgICAgIDxTcGFjZSBkaXJlY3Rpb249InZlcnRpY2FsIiBzaXplPXsxNn0gc3R5bGU9e3sgd2lkdGg6ICcxMDAlJyB9fT4KICAgICAgPENhcmQgc3R5bGU9e3sgbWF4V2lkdGg6IDkwMCB9fT4KICAgICAgICA8Rm9ybSBsYXlvdXQ9InZlcnRpY2FsIiBpbml0aWFsVmFsdWVzPXt7IG9zRmFtaWx5OiAndWJ1bnR1Jywgb3NWZXJzaW9uOiAnMjYuMDQnLCBhcmNoOiAneDg2XzY0JywgcGFja0NvZGU6ICdzdGFuZGFyZCcgfX0KICAgICAgICAgIG9uRmluaXNoPXthc3luYyAodmFsdWVzKSA9PiB7CiAgICAgICAgICAgIHNldEJ1c3kodHJ1ZSk7CiAgICAgICAgICAgIHRyeSB7IHNldFJlc3VsdChhd2FpdCBhZG1pbkFwaS5yZXNvbHZlVGVzdCh2YWx1ZXMpKTsgfQogICAgICAgICAgICBjYXRjaCAoZXJyb3IpIHsgbWVzc2FnZS5lcnJvcihTdHJpbmcoZXJyb3IpKTsgc2V0UmVzdWx0KHVuZGVmaW5lZCk7IH0KICAgICAgICAgICAgZmluYWxseSB7IHNldEJ1c3koZmFsc2UpOyB9CiAgICAgICAgICB9fT4KICAgICAgICAgIDxkaXYgc3R5bGU9e3sgZGlzcGxheTogJ2dyaWQnLCBncmlkVGVtcGxhdGVDb2x1bW5zOiAncmVwZWF0KDIsIG1pbm1heCgwLCAxZnIpKScsIGdhcDogMTYgfX0+CiAgICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0ib3NGYW1pbHkiIGxhYmVsPSJPUyBGYW1pbHkiPjxJbnB1dCAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9Im9zVmVyc2lvbiIgbGFiZWw9Ik9TIFZlcnNpb24iPjxJbnB1dCAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9ImFyY2giIGxhYmVsPSLmnrbmnoQiPjxJbnB1dCAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InBhY2tDb2RlIiBsYWJlbD0i5pyN5Yqh5YyFIj48SW5wdXQgLz48L0Zvcm0uSXRlbT4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPEJ1dHRvbiB0eXBlPSJwcmltYXJ5IiBodG1sVHlwZT0ic3VibWl0IiBsb2FkaW5nPXtidXN5fT7op6PmnpA8L0J1dHRvbj4KICAgICAgICA8L0Zvcm0+CiAgICAgIDwvQ2FyZD4KICAgICAge3Jlc3VsdCA/ICgKICAgICAgICA8Q2FyZCB0aXRsZT0i6Kej5p6Q57uT5p6cIj4KICAgICAgICAgIDxwcmUgc3R5bGU9e3sgYmFja2dyb3VuZDogJyMwZjE3MmEnLCBjb2xvcjogJyNjYmQ1ZTEnLCBwYWRkaW5nOiAxNiwgYm9yZGVyUmFkaXVzOiA4LCBvdmVyZmxvdzogJ2F1dG8nLCBtYXhIZWlnaHQ6IDYwMCB9fT4KICAgICAgICAgICAge0pTT04uc3RyaW5naWZ5KHJlc3VsdCwgbnVsbCwgMil9CiAgICAgICAgICA8L3ByZT4KICAgICAgICA8L0NhcmQ+CiAgICAgICkgOiBudWxsfQogICAgICA8L1NwYWNlPgogICAgPC9QYWdlQ29udGFpbmVyPgogICk7Cn0K
+import { useState } from 'react';
+import { App, Button, Card, Form, Input, Space, Typography } from 'antd';
+import { PageContainer } from '@ant-design/pro-components';
+import { adminApi } from '../../services/api';
+
+export function ResolveTestPage() {
+  const { message } = App.useApp();
+  const [result, setResult] = useState<unknown>();
+  const [busy, setBusy] = useState(false);
+
+  return (
+    <PageContainer
+      header={{ title: '解析测试台' }}
+      subTitle={result ? '解析完成' : '等待输入'}
+      content="与生产使用同一套解析服务代码，前端不做模拟"
+      footer={[
+        <Typography.Text key="hint" type="secondary">
+          提示：测试结果包含 traceId，排查解析差异时请一并提供。
+        </Typography.Text>
+      ]}
+    >
+      <Space orientation="vertical" size={16} style={{ width: '100%' }}>
+      <Card style={{ maxWidth: 900 }}>
+        <Form layout="vertical" initialValues={{ osFamily: 'ubuntu', osVersion: '26.04', arch: 'x86_64', packCode: 'standard' }}
+          onFinish={async (values) => {
+            setBusy(true);
+            try { setResult(await adminApi.resolveTest(values)); }
+            catch (error) { message.error(String(error)); setResult(undefined); }
+            finally { setBusy(false); }
+          }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 16 }}>
+            <Form.Item name="osFamily" label="OS Family"><Input /></Form.Item>
+            <Form.Item name="osVersion" label="OS Version"><Input /></Form.Item>
+            <Form.Item name="arch" label="架构"><Input /></Form.Item>
+            <Form.Item name="packCode" label="服务包"><Input /></Form.Item>
+          </div>
+          <Button type="primary" htmlType="submit" loading={busy}>解析</Button>
+        </Form>
+      </Card>
+      {result ? (
+        <Card title="解析结果">
+          <pre className="code-block">{JSON.stringify(result, null, 2)}</pre>
+        </Card>
+      ) : null}
+      </Space>
+    </PageContainer>
+  );
+}

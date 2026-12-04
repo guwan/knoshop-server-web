@@ -1,1 +1,111 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgQXBwLCBCdXR0b24sIEZvcm0sIElucHV0LCBNb2RhbCwgU3BhY2UsIFN3aXRjaCwgVGFibGUsIFRhZyB9IGZyb20gJ2FudGQnOwppbXBvcnQgeyBQYWdlQ29udGFpbmVyIH0gZnJvbSAnQGFudC1kZXNpZ24vcHJvLWNvbXBvbmVudHMnOwppbXBvcnQgdHlwZSB7IENvbHVtbnNUeXBlIH0gZnJvbSAnYW50ZC9lcy90YWJsZSc7CmltcG9ydCB7IGFkbWluQXBpLCB0eXBlIE9zUmVsZWFzZVJvdyB9IGZyb20gJy4uLy4uL3NlcnZpY2VzL2FwaSc7CgpleHBvcnQgZnVuY3Rpb24gT3NSZWxlYXNlc1BhZ2UoKSB7CiAgY29uc3QgeyBtZXNzYWdlLCBtb2RhbCB9ID0gQXBwLnVzZUFwcCgpOwogIGNvbnN0IFtyb3dzLCBzZXRSb3dzXSA9IHVzZVN0YXRlPE9zUmVsZWFzZVJvd1tdPihbXSk7CiAgY29uc3QgW29wZW4sIHNldE9wZW5dID0gdXNlU3RhdGUoZmFsc2UpOwogIGNvbnN0IFtlZGl0aW5nLCBzZXRFZGl0aW5nXSA9IHVzZVN0YXRlPE9zUmVsZWFzZVJvdz4oKTsKICBjb25zdCBbZm9ybV0gPSBGb3JtLnVzZUZvcm08T3NSZWxlYXNlUm93PigpOwoKICBjb25zdCBsb2FkID0gKCkgPT4gYWRtaW5BcGkub3NSZWxlYXNlcygpLnRoZW4oc2V0Um93cykuY2F0Y2goKGVycm9yKSA9PiBtZXNzYWdlLmVycm9yKFN0cmluZyhlcnJvcikpKTsKICB1c2VFZmZlY3QoKCkgPT4geyBsb2FkKCk7IH0sIFtdKTsKCiAgY29uc3Qgc2F2ZSA9IGFzeW5jIChyb3c6IE9zUmVsZWFzZVJvdykgPT4gewogICAgdHJ5IHsKICAgICAgaWYgKHJvdy5pZCkgYXdhaXQgYWRtaW5BcGkudXBkYXRlT3NSZWxlYXNlKHJvdy5pZCwgcm93KTsKICAgICAgZWxzZSBhd2FpdCBhZG1pbkFwaS5jcmVhdGVPc1JlbGVhc2Uocm93KTsKICAgICAgbWVzc2FnZS5zdWNjZXNzKCflt7Lkv53lrZjvvIzop6PmnpDnvJPlrZjlt7LlpLHmlYgnKTsKICAgICAgc2V0T3BlbihmYWxzZSk7IGxvYWQoKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7IG1lc3NhZ2UuZXJyb3IoU3RyaW5nKGVycm9yKSk7IH0KICB9OwoKICBjb25zdCBjb2x1bW5zOiBDb2x1bW5zVHlwZTxPc1JlbGVhc2VSb3c+ID0gWwogICAgeyB0aXRsZTogJ+WPkeihjOeJiCcsIGRhdGFJbmRleDogJ2ZhbWlseScsIHJlbmRlcjogKHY6IHN0cmluZykgPT4gPFRhZyBjb2xvcj0iYmx1ZSI+e3Z9PC9UYWc+IH0sCiAgICB7IHRpdGxlOiAn54mI5pysJywgZGF0YUluZGV4OiAndmVyc2lvbicgfSwKICAgIHsgdGl0bGU6ICfmnrbmnoQnLCBkYXRhSW5kZXg6ICdhcmNoJyB9LAogICAgeyB0aXRsZTogJ+S7o+WPtycsIGRhdGFJbmRleDogJ2NvZGVuYW1lJyB9LAogICAgeyB0aXRsZTogJ0VPTCcsIGRhdGFJbmRleDogJ2VvbERhdGUnIH0sCiAgICB7IHRpdGxlOiAn5ZCv55SoJywgZGF0YUluZGV4OiAnZW5hYmxlZCcsIHJlbmRlcjogKHY6IGJvb2xlYW4sIHJvdykgPT4gPFN3aXRjaCBjaGVja2VkPXt2fSBvbkNoYW5nZT17KG5leHQpID0+IHNhdmUoeyAuLi5yb3csIGVuYWJsZWQ6IG5leHQgfSl9IC8+IH0sCiAgICB7CiAgICAgIHRpdGxlOiAn5pON5L2cJywga2V5OiAnYWN0aW9ucycsCiAgICAgIHJlbmRlcjogKF86IHVua25vd24sIHJvdykgPT4gKAogICAgICAgIDxTcGFjZT4KICAgICAgICAgIDxCdXR0b24gdHlwZT0ibGluayIgb25DbGljaz17KCkgPT4geyBzZXRFZGl0aW5nKHJvdyk7IGZvcm0uc2V0RmllbGRzVmFsdWUocm93KTsgc2V0T3Blbih0cnVlKTsgfX0+57yW6L6RPC9CdXR0b24+CiAgICAgICAgICA8QnV0dG9uIHR5cGU9ImxpbmsiIGRhbmdlciBvbkNsaWNrPXsoKSA9PiBtb2RhbC5jb25maXJtKHsgdGl0bGU6IGDliKDpmaQgJHtyb3cuZmFtaWx5fSAke3Jvdy52ZXJzaW9ufS8ke3Jvdy5hcmNofe+8n2AsIG9uT2s6IGFzeW5jICgpID0+IHsgYXdhaXQgYWRtaW5BcGkuZGVsZXRlT3NSZWxlYXNlKHJvdy5pZCEpOyBsb2FkKCk7IH0gfSl9PuWIoOmZpDwvQnV0dG9uPgogICAgICAgIDwvU3BhY2U+CiAgICAgICkKICAgIH0KICBdOwoKICByZXR1cm4gKAogICAgPFBhZ2VDb250YWluZXIKICAgICAgaGVhZGVyPXt7CiAgICAgICAgdGl0bGU6ICdPUyDnn6npmLUnLAogICAgICAgIGV4dHJhOiBbPEJ1dHRvbiBrZXk9ImFkZCIgdHlwZT0icHJpbWFyeSIgb25DbGljaz17KCkgPT4geyBzZXRFZGl0aW5nKHVuZGVmaW5lZCk7IGZvcm0ucmVzZXRGaWVsZHMoKTsgZm9ybS5zZXRGaWVsZHNWYWx1ZSh7IGVuYWJsZWQ6IHRydWUsIGFyY2g6ICd4ODZfNjQnIH0pOyBzZXRPcGVuKHRydWUpOyB9fT7mlrDlop48L0J1dHRvbj5dCiAgICAgIH19CiAgICAgIGNvbnRlbnQ9Iue7tOaKpOWPkeihjOeJiOOAgeeJiOacrOOAgeaetuaehOS4jiBFT0wiCiAgICA+CiAgICAgIDxTcGFjZSBkaXJlY3Rpb249InZlcnRpY2FsIiBzaXplPXsxNn0gc3R5bGU9e3sgd2lkdGg6ICcxMDAlJyB9fT4KICAgICAgPFRhYmxlIHJvd0tleT0iaWQiIGRhdGFTb3VyY2U9e3Jvd3N9IGNvbHVtbnM9e2NvbHVtbnN9IHBhZ2luYXRpb249e3sgcGFnZVNpemU6IDIwIH19IC8+CiAgICAgIDxNb2RhbCB0aXRsZT17ZWRpdGluZyA/ICfnvJbovpEgT1MnIDogJ+aWsOWiniBPUyd9IG9wZW49e29wZW59IG9uQ2FuY2VsPXsoKSA9PiBzZXRPcGVuKGZhbHNlKX0gb25Paz17YXN5bmMgKCkgPT4gc2F2ZShhd2FpdCBmb3JtLnZhbGlkYXRlRmllbGRzKCkpfT4KICAgICAgICA8Rm9ybSBmb3JtPXtmb3JtfSBsYXlvdXQ9InZlcnRpY2FsIj4KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0iZmFtaWx5IiBsYWJlbD0i5Y+R6KGM54mIIiBydWxlcz17W3sgcmVxdWlyZWQ6IHRydWUgfV19PjxJbnB1dCBwbGFjZWhvbGRlcj0idWJ1bnR1IiAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJ2ZXJzaW9uIiBsYWJlbD0i54mI5pysIiBydWxlcz17W3sgcmVxdWlyZWQ6IHRydWUgfV19PjxJbnB1dCBwbGFjZWhvbGRlcj0iMjYuMDQiIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9ImFyY2giIGxhYmVsPSLmnrbmnoQiIHJ1bGVzPXtbeyByZXF1aXJlZDogdHJ1ZSB9XX0+PElucHV0IHBsYWNlaG9sZGVyPSJ4ODZfNjQgLyBhcm02NCAvIGFueSIgLz48L0Zvcm0uSXRlbT4KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0iY29kZW5hbWUiIGxhYmVsPSLku6Plj7ciPjxJbnB1dCAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJlb2xEYXRlIiBsYWJlbD0iRU9MIOaXpeacnyI+PElucHV0IHBsYWNlaG9sZGVyPSJZWVlZLU1NLUREIiAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJlbmFibGVkIiBsYWJlbD0i5ZCv55SoIiB2YWx1ZVByb3BOYW1lPSJjaGVja2VkIj48U3dpdGNoIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgPC9Gb3JtPgogICAgICA8L01vZGFsPgogICAgICA8L1NwYWNlPgogICAgPC9QYWdlQ29udGFpbmVyPgogICk7Cn0K
+import { useEffect, useState } from 'react';
+import { App, Button, Empty, Form, Input, Modal, Space, Switch, Table, Tag, Typography } from 'antd';
+import { PageContainer } from '@ant-design/pro-components';
+import { SearchOutlined } from '@ant-design/icons';
+import type { ColumnsType } from 'antd/es/table';
+import { adminApi, type OsReleaseRow } from '../../services/api';
+
+export function OsReleasesPage() {
+  const { message, modal } = App.useApp();
+  const [rows, setRows] = useState<OsReleaseRow[]>([]);
+  const [keyword, setKeyword] = useState('');
+  const [open, setOpen] = useState(false);
+  const [editing, setEditing] = useState<OsReleaseRow>();
+  const [form] = Form.useForm<OsReleaseRow>();
+
+  const load = () => adminApi.osReleases().then(setRows).catch((error) => message.error(String(error)));
+  useEffect(() => { load(); }, []);
+
+  const save = async (row: OsReleaseRow) => {
+    try {
+      if (row.id) await adminApi.updateOsRelease(row.id, row);
+      else await adminApi.createOsRelease(row);
+      message.success('已保存，解析缓存已失效');
+      setOpen(false);
+      load();
+    } catch (error) { message.error(String(error)); }
+  };
+
+  const columns: ColumnsType<OsReleaseRow> = [
+    { title: '发行版', dataIndex: 'family', render: (value: string) => <Tag color="blue">{value}</Tag> },
+    { title: '版本', dataIndex: 'version', render: (value: string) => <span className="app-mono">{value}</span> },
+    { title: '架构', dataIndex: 'arch' },
+    { title: '代号', dataIndex: 'codename', render: (value?: string) => value ?? '-' },
+    { title: 'EOL', dataIndex: 'eolDate', render: (value?: string) => value ?? '-' },
+    { title: '启用', dataIndex: 'enabled', render: (value: boolean, row) => <Switch checked={value} onChange={(next) => save({ ...row, enabled: next })} /> },
+    {
+      title: '操作', key: 'actions',
+      render: (_: unknown, row) => (
+        <Space size={0}>
+          <Button type="link" onClick={() => { setEditing(row); form.setFieldsValue(row); setOpen(true); }}>编辑</Button>
+          <Button type="link" danger onClick={() => modal.confirm({
+            title: `删除 ${row.family} ${row.version}/${row.arch}？`,
+            onOk: async () => { await adminApi.deleteOsRelease(row.id!); load(); }
+          })}>删除</Button>
+        </Space>
+      )
+    }
+  ];
+
+  const normalized = keyword.trim().toLowerCase();
+  const dataSource = normalized
+    ? rows.filter((row) => `${row.family} ${row.version} ${row.arch} ${row.codename ?? ''}`.toLowerCase().includes(normalized))
+    : rows;
+
+  return (
+    <PageContainer
+      header={{
+        title: 'OS 矩阵',
+        extra: [
+          <Input
+            key="search"
+            allowClear
+            prefix={<SearchOutlined />}
+            placeholder="搜索发行版 / 版本"
+            value={keyword}
+            onChange={(event) => setKeyword(event.target.value)}
+            style={{ width: 220 }}
+          />,
+          <Button key="add" type="primary" onClick={() => {
+            setEditing(undefined);
+            form.resetFields();
+            form.setFieldsValue({ enabled: true, arch: 'x86_64' });
+            setOpen(true);
+          }}>新增 OS</Button>
+        ]
+      }}
+      subTitle={`共 ${rows.length} 条 OS · ${rows.filter((row) => row.enabled).length} 条启用`}
+      content="维护发行版、版本、架构与 EOL；停用后该行不参与解析"
+      footer={[
+        <Typography.Text key="hint" type="secondary">
+          提示：EOL 日期仅作维护参考；停用的 OS 不会参与版本解析。
+        </Typography.Text>
+      ]}
+    >
+      <Table
+        rowKey="id"
+        dataSource={dataSource}
+        columns={columns}
+        pagination={{ pageSize: 20, showTotal: (total) => `共 ${total} 条记录` }}
+        locale={{ emptyText: <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} description={normalized ? '没有匹配的 OS' : '尚未录入 OS 版本'} /> }}
+        scroll={{ x: 900 }}
+      />
+      <Modal
+        title={editing ? '编辑 OS 版本' : '新增 OS 版本'}
+        open={open}
+        onCancel={() => setOpen(false)}
+        destroyOnHidden
+        onOk={async () => save(await form.validateFields())}
+      >
+        <Form form={form} layout="vertical" requiredMark={false}>
+          <Form.Item name="family" label="发行版" rules={[{ required: true }]}><Input placeholder="ubuntu" /></Form.Item>
+          <Form.Item name="version" label="版本" rules={[{ required: true }]}><Input placeholder="26.04" /></Form.Item>
+          <Form.Item name="arch" label="架构" rules={[{ required: true }]}><Input placeholder="x86_64 / arm64 / any" /></Form.Item>
+          <Form.Item name="codename" label="代号"><Input /></Form.Item>
+          <Form.Item name="eolDate" label="EOL 日期"><Input placeholder="YYYY-MM-DD" /></Form.Item>
+          <Form.Item name="enabled" label="启用" valuePropName="checked"><Switch /></Form.Item>
+        </Form>
+      </Modal>
+    </PageContainer>
+  );
+}

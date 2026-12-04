@@ -1,1 +1,12 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZSc7CmltcG9ydCByZWFjdCBmcm9tICdAdml0ZWpzL3BsdWdpbi1yZWFjdCc7CgpleHBvcnQgZGVmYXVsdCBkZWZpbmVDb25maWcoewogIGJhc2U6ICcvJywKICBwbHVnaW5zOiBbcmVhY3QoKV0sCiAgYnVpbGQ6IHsgb3V0RGlyOiAnZGlzdCcsIGNodW5rU2l6ZVdhcm5pbmdMaW1pdDogNjAwIH0sCiAgc2VydmVyOiB7CiAgICBwb3J0OiA1MTc0LAogICAgcHJveHk6IHsgJy9hcGkvdjEnOiB7IHRhcmdldDogJ2h0dHA6Ly9sb2NhbGhvc3Q6ODA4MScsIGNoYW5nZU9yaWdpbjogdHJ1ZSB9IH0KICB9Cn0pOwo=
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  base: '/',
+  plugins: [react()],
+  build: { outDir: 'dist', chunkSizeWarningLimit: 600 },
+  server: {
+    port: 5174,
+    proxy: { '/api/v1': { target: 'http://localhost:8081', changeOrigin: true } }
+  }
+});

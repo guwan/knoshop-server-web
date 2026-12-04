@@ -1,1 +1,33 @@
-aW1wb3J0IHR5cGUgeyBSZWFjdE5vZGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IGNyZWF0ZUJyb3dzZXJSb3V0ZXIsIE5hdmlnYXRlIH0gZnJvbSAncmVhY3Qtcm91dGVyLWRvbSc7CmltcG9ydCB7IGlzTG9nZ2VkSW4gfSBmcm9tICcuLi9zZXJ2aWNlcy9hcGknOwppbXBvcnQgeyBBZG1pbkxheW91dCB9IGZyb20gJy4vbGF5b3V0JzsKaW1wb3J0IHsgTG9naW5QYWdlIH0gZnJvbSAnLi4vcGFnZXMvbG9naW4nOwppbXBvcnQgeyBPc1JlbGVhc2VzUGFnZSB9IGZyb20gJy4uL3BhZ2VzL29zLXJlbGVhc2VzJzsKaW1wb3J0IHsgU29mdHdhcmVWZXJzaW9uc1BhZ2UgfSBmcm9tICcuLi9wYWdlcy9zb2Z0d2FyZS12ZXJzaW9ucyc7CmltcG9ydCB7IFBhY2tzUGFnZSB9IGZyb20gJy4uL3BhZ2VzL3BhY2tzJzsKaW1wb3J0IHsgU2NyaXB0c1BhZ2UgfSBmcm9tICcuLi9wYWdlcy9zY3JpcHRzJzsKaW1wb3J0IHsgUmVzb2x2ZVRlc3RQYWdlIH0gZnJvbSAnLi4vcGFnZXMvcmVzb2x2ZS10ZXN0JzsKaW1wb3J0IHsgQXVkaXRMb2dzUGFnZSB9IGZyb20gJy4uL3BhZ2VzL2F1ZGl0LWxvZ3MnOwoKZnVuY3Rpb24gR3VhcmQoeyBjaGlsZHJlbiB9OiB7IGNoaWxkcmVuOiBSZWFjdE5vZGUgfSkgewogIHJldHVybiBpc0xvZ2dlZEluKCkgPyA8PntjaGlsZHJlbn08Lz4gOiA8TmF2aWdhdGUgdG89Ii9sb2dpbiIgcmVwbGFjZSAvPjsKfQoKZXhwb3J0IGNvbnN0IHJvdXRlciA9IGNyZWF0ZUJyb3dzZXJSb3V0ZXIoWwogIHsgcGF0aDogJy9sb2dpbicsIGVsZW1lbnQ6IDxMb2dpblBhZ2UgLz4gfSwKICB7IHBhdGg6ICcvJywgZWxlbWVudDogPE5hdmlnYXRlIHRvPSIvb3MtcmVsZWFzZXMiIHJlcGxhY2UgLz4gfSwKICAuLi5bCiAgICBbJ29zLXJlbGVhc2VzJywgT3NSZWxlYXNlc1BhZ2VdLAogICAgWydzb2Z0d2FyZS12ZXJzaW9ucycsIFNvZnR3YXJlVmVyc2lvbnNQYWdlXSwKICAgIFsncGFja3MnLCBQYWNrc1BhZ2VdLAogICAgWydzY3JpcHRzJywgU2NyaXB0c1BhZ2VdLAogICAgWydyZXNvbHZlLXRlc3QnLCBSZXNvbHZlVGVzdFBhZ2VdLAogICAgWydhdWRpdC1sb2dzJywgQXVkaXRMb2dzUGFnZV0KICBdLm1hcCgoW3BhdGgsIFBhZ2VdKSA9PiAoewogICAgcGF0aDogYC8ke3BhdGggYXMgc3RyaW5nfWAsCiAgICBlbGVtZW50OiA8R3VhcmQ+PEFkbWluTGF5b3V0PjxQYWdlIC8+PC9BZG1pbkxheW91dD48L0d1YXJkPgogIH0pKQpdKTsK
+import type { ReactNode } from 'react';
+import { createBrowserRouter, Navigate } from 'react-router-dom';
+import { isLoggedIn } from '../services/api';
+import { AdminLayout } from './layout';
+import { LoginPage } from '../pages/login';
+import { OverviewPage } from '../pages/overview';
+import { OsReleasesPage } from '../pages/os-releases';
+import { SoftwareVersionsPage } from '../pages/software-versions';
+import { PacksPage } from '../pages/packs';
+import { ScriptsPage } from '../pages/scripts';
+import { ResolveTestPage } from '../pages/resolve-test';
+import { AuditLogsPage } from '../pages/audit-logs';
+
+function Guard({ children }: { children: ReactNode }) {
+  return isLoggedIn() ? <>{children}</> : <Navigate to="/login" replace />;
+}
+
+export const router = createBrowserRouter([
+  { path: '/login', element: <LoginPage /> },
+  { path: '/', element: <Navigate to="/overview" replace /> },
+  ...[
+    ['overview', OverviewPage],
+    ['os-releases', OsReleasesPage],
+    ['software-versions', SoftwareVersionsPage],
+    ['packs', PacksPage],
+    ['scripts', ScriptsPage],
+    ['resolve-test', ResolveTestPage],
+    ['audit-logs', AuditLogsPage]
+  ].map(([path, Page]) => ({
+    path: `/${path as string}`,
+    element: <Guard><AdminLayout><Page /></AdminLayout></Guard>
+  }))
+]);

@@ -1,1 +1,80 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgQXBwLCBCdXR0b24sIFNwYWNlLCBTd2l0Y2gsIFRhYmxlLCBUYWcgfSBmcm9tICdhbnRkJzsKaW1wb3J0IHsgUGFnZUNvbnRhaW5lciB9IGZyb20gJ0BhbnQtZGVzaWduL3Byby1jb21wb25lbnRzJzsKaW1wb3J0IHR5cGUgeyBDb2x1bW5zVHlwZSB9IGZyb20gJ2FudGQvZXMvdGFibGUnOwppbXBvcnQgeyBhZG1pbkFwaSB9IGZyb20gJy4uLy4uL3NlcnZpY2VzL2FwaSc7Cgp0eXBlIFBhY2tSb3cgPSB7IGlkOiBzdHJpbmc7IGNvZGU6IHN0cmluZzsgbmFtZTogc3RyaW5nOyBkZXNjcmlwdGlvbj86IHN0cmluZzsgZW5hYmxlZDogYm9vbGVhbiB9OwoKZXhwb3J0IGZ1bmN0aW9uIFBhY2tzUGFnZSgpIHsKICBjb25zdCB7IG1lc3NhZ2UgfSA9IEFwcC51c2VBcHAoKTsKICBjb25zdCBbcm93cywgc2V0Um93c10gPSB1c2VTdGF0ZTxQYWNrUm93W10+KFtdKTsKICBjb25zdCBsb2FkID0gKCkgPT4gYWRtaW5BcGkucGFja3MoKS50aGVuKHNldFJvd3MpLmNhdGNoKChlcnJvcikgPT4gbWVzc2FnZS5lcnJvcihTdHJpbmcoZXJyb3IpKSk7CiAgdXNlRWZmZWN0KCgpID0+IHsgbG9hZCgpOyB9LCBbXSk7CgogIGNvbnN0IGNvbHVtbnM6IENvbHVtbnNUeXBlPFBhY2tSb3c+ID0gWwogICAgeyB0aXRsZTogJ+S7o+eggScsIGRhdGFJbmRleDogJ2NvZGUnLCByZW5kZXI6ICh2OiBzdHJpbmcpID0+IDxUYWcgY29sb3I9ImJsdWUiPnt2fTwvVGFnPiB9LAogICAgeyB0aXRsZTogJ+WQjeensCcsIGRhdGFJbmRleDogJ25hbWUnIH0sCiAgICB7IHRpdGxlOiAn5o+P6L+wJywgZGF0YUluZGV4OiAnZGVzY3JpcHRpb24nIH0sCiAgICB7IHRpdGxlOiAn5ZCv55SoJywgZGF0YUluZGV4OiAnZW5hYmxlZCcsIHJlbmRlcjogKHY6IGJvb2xlYW4sIHJvdykgPT4gKAogICAgICA8U3dpdGNoIGNoZWNrZWQ9e3Z9IG9uQ2hhbmdlPXthc3luYyAobmV4dCkgPT4gewogICAgICAgIHRyeSB7IGF3YWl0IGFkbWluQXBpLnRvZ2dsZVBhY2socm93LmlkLCBuZXh0KTsgbWVzc2FnZS5zdWNjZXNzKCflt7Lkv53lrZgnKTsgbG9hZCgpOyB9CiAgICAgICAgY2F0Y2ggKGVycm9yKSB7IG1lc3NhZ2UuZXJyb3IoU3RyaW5nKGVycm9yKSk7IH0KICAgICAgfX0gLz4KICAgICkgfQogIF07CgogIHJldHVybiAoCiAgICA8UGFnZUNvbnRhaW5lcgogICAgICBoZWFkZXI9e3sgdGl0bGU6ICfmnI3liqHljIXnvJbmjpInLCBleHRyYTogWzxCdXR0b24ga2V5PSJyZWxvYWQiIG9uQ2xpY2s9e2xvYWR9PuWIt+aWsDwvQnV0dG9uPl0gfX0KICAgICAgY29udGVudD0i5Y+q5pyJ5ZCv55So5LiU5bey5Y+R5biD55qE5YyF5Y+C5LiO6Kej5p6Q77yb5Y+Y5pu056uL5Y2z5aSx5pWI57yT5a2YIgogICAgPgogICAgICA8U3BhY2UgZGlyZWN0aW9uPSJ2ZXJ0aWNhbCIgc2l6ZT17MTZ9IHN0eWxlPXt7IHdpZHRoOiAnMTAwJScgfX0+CiAgICAgIDxUYWJsZSByb3dLZXk9ImlkIiBkYXRhU291cmNlPXtyb3dzfSBjb2x1bW5zPXtjb2x1bW5zfSBwYWdpbmF0aW9uPXtmYWxzZX0gLz4KICAgICAgPC9TcGFjZT4KICAgIDwvUGFnZUNvbnRhaW5lcj4KICApOwp9Cg==
+import { useEffect, useState } from 'react';
+import { App, Button, Empty, Input, Space, Switch, Table, Tag, Typography } from 'antd';
+import { PageContainer } from '@ant-design/pro-components';
+import { SearchOutlined } from '@ant-design/icons';
+import type { ColumnsType } from 'antd/es/table';
+import { adminApi } from '../../services/api';
+
+type PackRow = { id: string; code: string; name: string; description?: string; enabled: boolean };
+
+export function PacksPage() {
+  const { message } = App.useApp();
+  const [rows, setRows] = useState<PackRow[]>([]);
+  const [keyword, setKeyword] = useState('');
+  const [enabled, setEnabled] = useState<'all' | 'yes' | 'no'>('all');
+  const load = () => adminApi.packs().then(setRows).catch((error) => message.error(String(error)));
+  useEffect(() => { load(); }, []);
+
+  const columns: ColumnsType<PackRow> = [
+    { title: '代码', dataIndex: 'code', render: (value: string) => <Tag color="blue">{value}</Tag> },
+    { title: '名称', dataIndex: 'name', render: (value: string) => <Typography.Text strong>{value}</Typography.Text> },
+    { title: '描述', dataIndex: 'description', render: (value?: string) => value ?? '-' },
+    { title: '启用', dataIndex: 'enabled', render: (value: boolean, row) => (
+      <Switch checked={value} onChange={async (next) => {
+        try { await adminApi.togglePack(row.id, next); message.success('已保存'); load(); }
+        catch (error) { message.error(String(error)); }
+      }} />
+    ) }
+  ];
+
+  const normalized = keyword.trim().toLowerCase();
+  const dataSource = rows.filter((row) => {
+    const matchesKeyword = !normalized || `${row.code} ${row.name} ${row.description ?? ''}`.toLowerCase().includes(normalized);
+    const matchesEnabled = enabled === 'all' || (enabled === 'yes' ? row.enabled : !row.enabled);
+    return matchesKeyword && matchesEnabled;
+  });
+
+  return (
+    <PageContainer
+      header={{
+        title: '服务包编排',
+        extra: [
+          <Input
+            key="search"
+            allowClear
+            prefix={<SearchOutlined />}
+            placeholder="搜索服务包"
+            value={keyword}
+            onChange={(event) => setKeyword(event.target.value)}
+            style={{ width: 200 }}
+          />,
+          <Button key="reload" onClick={load}>刷新</Button>
+        ]
+      }}
+      subTitle={`共 ${rows.length} 个服务包 · ${rows.filter((row) => row.enabled).length} 个启用`}
+      content="只有启用且已发布的包参与解析；变更立即失效缓存"
+      tabList={[
+        { key: 'all', tab: '全部' },
+        { key: 'yes', tab: '已启用' },
+        { key: 'no', tab: '已停用' }
+      ]}
+      tabActiveKey={enabled}
+      onTabChange={(key) => setEnabled(key as 'all' | 'yes' | 'no')}
+      footer={[
+        <Typography.Text key="hint" type="secondary">
+          提示：停用服务包会立即影响执行体侧的“可安装”列表。
+        </Typography.Text>
+      ]}
+    >
+      <Space orientation="vertical" size={16} style={{ width: '100%' }}>
+        <Table
+          rowKey="id"
+          dataSource={dataSource}
+          columns={columns}
+          pagination={{ pageSize: 20, showTotal: (total) => `共 ${total} 个服务包` }}
+          locale={{ emptyText: <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} description={normalized ? '没有匹配的服务包' : '尚未编排服务包'} /> }}
+        />
+      </Space>
+    </PageContainer>
+  );
+}

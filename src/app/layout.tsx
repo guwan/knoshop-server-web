@@ -1,1 +1,68 @@
-aW1wb3J0IHR5cGUgeyBSZWFjdE5vZGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IExpbmssIHVzZUxvY2F0aW9uLCB1c2VOYXZpZ2F0ZSB9IGZyb20gJ3JlYWN0LXJvdXRlci1kb20nOwppbXBvcnQgeyBQcm9MYXlvdXQgfSBmcm9tICdAYW50LWRlc2lnbi9wcm8tY29tcG9uZW50cyc7CmltcG9ydCB7IEJ1dHRvbiB9IGZyb20gJ2FudGQnOwppbXBvcnQgeyBjbGVhclRva2VucyB9IGZyb20gJy4uL3NlcnZpY2VzL2FwaSc7Cgpjb25zdCByb3V0ZXMgPSBbCiAgeyBwYXRoOiAnL29zLXJlbGVhc2VzJywgbmFtZTogJ09TIOefqemYtScsIGljb246ICfwn5CnJyB9LAogIHsgcGF0aDogJy9zb2Z0d2FyZS12ZXJzaW9ucycsIG5hbWU6ICfova/ku7bkuI7niYjmnKwnLCBpY29uOiAn8J+nqScgfSwKICB7IHBhdGg6ICcvcGFja3MnLCBuYW1lOiAn5pyN5Yqh5YyF57yW5o6SJywgaWNvbjogJ/Cfk6YnIH0sCiAgeyBwYXRoOiAnL3NjcmlwdHMnLCBuYW1lOiAn6ISa5pys566h55CGJywgaWNvbjogJ/Cfk5wnIH0sCiAgeyBwYXRoOiAnL3Jlc29sdmUtdGVzdCcsIG5hbWU6ICfop6PmnpDmtYvor5Xlj7AnLCBpY29uOiAn8J+UjScgfSwKICB7IHBhdGg6ICcvYXVkaXQtbG9ncycsIG5hbWU6ICflrqHorqHml6Xlv5cnLCBpY29uOiAn8J+TmicgfQpdOwoKZXhwb3J0IGZ1bmN0aW9uIEFkbWluTGF5b3V0KHsgY2hpbGRyZW4gfTogeyBjaGlsZHJlbjogUmVhY3ROb2RlIH0pIHsKICBjb25zdCBsb2NhdGlvbiA9IHVzZUxvY2F0aW9uKCk7CiAgY29uc3QgbmF2aWdhdGUgPSB1c2VOYXZpZ2F0ZSgpOwogIHJldHVybiAoCiAgICA8UHJvTGF5b3V0CiAgICAgIHRpdGxlPSJrbm9zaG9wIOS4reWPsCIKICAgICAgbGF5b3V0PSJtaXgiCiAgICAgIGxvZ289ezxzcGFuIHN0eWxlPXt7IGZvbnRXZWlnaHQ6IDcwMCwgZm9udFNpemU6IDE4IH19Pks8L3NwYW4+fQogICAgICBsb2NhdGlvbj17eyBwYXRobmFtZTogbG9jYXRpb24ucGF0aG5hbWUgfX0KICAgICAgcm91dGU9e3sgcGF0aDogJy8nLCByb3V0ZXMgfX0KICAgICAgbWVudUl0ZW1SZW5kZXI9eyhpdGVtLCBkb20pID0+IDxMaW5rIHRvPXtpdGVtLnBhdGggPz8gJy8nfT57ZG9tfTwvTGluaz59CiAgICAgIGFjdGlvbnNSZW5kZXI9eygpID0+IFsKICAgICAgICA8QnV0dG9uIGtleT0ibG9nb3V0IiB0eXBlPSJ0ZXh0IiBvbkNsaWNrPXsoKSA9PiB7IGNsZWFyVG9rZW5zKCk7IG5hdmlnYXRlKCcvbG9naW4nKTsgfX0+6YCA5Ye6PC9CdXR0b24+CiAgICAgIF19CiAgICA+CiAgICAgIDxkaXYgc3R5bGU9e3sgcGFkZGluZzogMjQsIHdpZHRoOiAnMTAwJScsIG1heFdpZHRoOiAxNDAwLCBtYXJnaW46ICcwIGF1dG8nLCBmbGV4OiAnMSAxIGF1dG8nLCBtaW5XaWR0aDogMCB9fT57Y2hpbGRyZW59PC9kaXY+CiAgICA8L1Byb0xheW91dD4KICApOwp9Cg==
+import type { ReactNode } from 'react';
+import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { ProLayout } from '@ant-design/pro-components';
+import { Avatar, Button, Dropdown } from 'antd';
+import {
+  AppstoreOutlined,
+  CodeOutlined,
+  DashboardOutlined,
+  DesktopOutlined,
+  FileSearchOutlined,
+  ExperimentOutlined,
+  InboxOutlined,
+  LogoutOutlined,
+  UserOutlined
+} from '@ant-design/icons';
+import { clearTokens } from '../services/api';
+
+const routes = [
+  { path: '/overview', name: '中台总览', icon: <DashboardOutlined /> },
+  { path: '/os-releases', name: 'OS 矩阵', icon: <DesktopOutlined /> },
+  { path: '/software-versions', name: '软件与版本', icon: <AppstoreOutlined /> },
+  { path: '/packs', name: '服务包编排', icon: <InboxOutlined /> },
+  { path: '/scripts', name: '脚本管理', icon: <CodeOutlined /> },
+  { path: '/resolve-test', name: '解析测试台', icon: <ExperimentOutlined /> },
+  { path: '/audit-logs', name: '审计日志', icon: <FileSearchOutlined /> }
+];
+
+export function AdminLayout({ children }: { children: ReactNode }) {
+  const location = useLocation();
+  const navigate = useNavigate();
+  return (
+    <ProLayout
+      title="knoshop 中台"
+      layout="mix"
+      fixedHeader
+      fixSiderbar
+      logo={<span className="app-brand-mark">K</span>}
+      location={{ pathname: location.pathname }}
+      route={{ path: '/', routes }}
+      menuItemRender={(item, dom) => <Link to={item.path ?? '/'}>{dom}</Link>}
+      actionsRender={() => [
+        <Dropdown
+          key="user"
+          trigger={['click']}
+          menu={{
+            items: [
+              {
+                key: 'logout',
+                icon: <LogoutOutlined />,
+                label: '退出登录',
+                danger: true,
+                onClick: () => { clearTokens(); navigate('/login'); }
+              }
+            ]
+          }}
+        >
+          <Button type="text" className="app-user-chip">
+            <Avatar size={26} icon={<UserOutlined />} />
+            管理员
+          </Button>
+        </Dropdown>
+      ]}
+      footerRender={() => <div className="app-app-footer">knoshop 版本知识中台 · 所有变更均写入审计日志</div>}
+    >
+      <div className="app-content-shell">{children}</div>
+    </ProLayout>
+  );
+}

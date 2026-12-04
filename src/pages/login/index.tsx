@@ -1,1 +1,58 @@
-aW1wb3J0IHsgdXNlU3RhdGUgfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7IHVzZU5hdmlnYXRlIH0gZnJvbSAncmVhY3Qtcm91dGVyLWRvbSc7CmltcG9ydCB7IEFsZXJ0LCBCdXR0b24sIENhcmQsIEZvcm0sIElucHV0LCBUeXBvZ3JhcGh5IH0gZnJvbSAnYW50ZCc7CmltcG9ydCB7IGFkbWluQXBpIH0gZnJvbSAnLi4vLi4vc2VydmljZXMvYXBpJzsKCmV4cG9ydCBmdW5jdGlvbiBMb2dpblBhZ2UoKSB7CiAgY29uc3QgbmF2aWdhdGUgPSB1c2VOYXZpZ2F0ZSgpOwogIGNvbnN0IFtlcnJvciwgc2V0RXJyb3JdID0gdXNlU3RhdGU8c3RyaW5nPigpOwogIGNvbnN0IFtidXN5LCBzZXRCdXN5XSA9IHVzZVN0YXRlKGZhbHNlKTsKICByZXR1cm4gKAogICAgPGRpdiBzdHlsZT17eyBtaW5IZWlnaHQ6ICcxMDB2aCcsIGRpc3BsYXk6ICdncmlkJywgcGxhY2VJdGVtczogJ2NlbnRlcicsIGJhY2tncm91bmQ6ICcjZjBmZGZhJyB9fT4KICAgICAgPENhcmQgdGl0bGU9Imtub3Nob3Ag5Lit5Y+w566h55CG56uvIiBzdHlsZT17eyB3aWR0aDogNDAwIH19PgogICAgICAgIDxUeXBvZ3JhcGh5LlBhcmFncmFwaCB0eXBlPSJzZWNvbmRhcnkiPuS7hemZkOWGhemDqOS6uuWRmOS9v+eUqO+8jOivt+WLv+WvueWFrOe9keWMv+WQjeW8gOaUvuOAgjwvVHlwb2dyYXBoeS5QYXJhZ3JhcGg+CiAgICAgICAgPEZvcm0gbGF5b3V0PSJ2ZXJ0aWNhbCIgb25GaW5pc2g9e2FzeW5jICh2YWx1ZXMpID0+IHsKICAgICAgICAgIHNldEJ1c3kodHJ1ZSk7IHNldEVycm9yKHVuZGVmaW5lZCk7CiAgICAgICAgICB0cnkgeyBhd2FpdCBhZG1pbkFwaS5sb2dpbih2YWx1ZXMudXNlcm5hbWUsIHZhbHVlcy5wYXNzd29yZCk7IG5hdmlnYXRlKCcvb3MtcmVsZWFzZXMnLCB7IHJlcGxhY2U6IHRydWUgfSk7IH0KICAgICAgICAgIGNhdGNoIChjYXVnaHQpIHsgc2V0RXJyb3IoY2F1Z2h0IGluc3RhbmNlb2YgRXJyb3IgPyBjYXVnaHQubWVzc2FnZSA6IFN0cmluZyhjYXVnaHQpKTsgfQogICAgICAgICAgZmluYWxseSB7IHNldEJ1c3koZmFsc2UpOyB9CiAgICAgICAgfX0+CiAgICAgICAgICB7ZXJyb3IgPyA8QWxlcnQgdHlwZT0iZXJyb3IiIHNob3dJY29uIG1lc3NhZ2U9e2Vycm9yfSBzdHlsZT17eyBtYXJnaW5Cb3R0b206IDEyIH19IC8+IDogbnVsbH0KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0idXNlcm5hbWUiIGxhYmVsPSLotKblj7ciIHJ1bGVzPXtbeyByZXF1aXJlZDogdHJ1ZSB9XX0+PElucHV0IGF1dG9Db21wbGV0ZT0idXNlcm5hbWUiIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InBhc3N3b3JkIiBsYWJlbD0i5a+G56CBIiBydWxlcz17W3sgcmVxdWlyZWQ6IHRydWUgfV19PjxJbnB1dC5QYXNzd29yZCBhdXRvQ29tcGxldGU9ImN1cnJlbnQtcGFzc3dvcmQiIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8QnV0dG9uIHR5cGU9InByaW1hcnkiIGh0bWxUeXBlPSJzdWJtaXQiIGJsb2NrIGxvYWRpbmc9e2J1c3l9PueZu+W9lTwvQnV0dG9uPgogICAgICAgIDwvRm9ybT4KICAgICAgPC9DYXJkPgogICAgPC9kaXY+CiAgKTsKfQo=
+import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
+import { Alert, Button, Card, Form, Input, Typography } from 'antd';
+import { ApiOutlined, DatabaseOutlined, SafetyCertificateOutlined } from '@ant-design/icons';
+import { adminApi } from '../../services/api';
+import { AuthShell } from '../../components/AuthShell';
+
+export function LoginPage() {
+  const navigate = useNavigate();
+  const [error, setError] = useState<string>();
+  const [busy, setBusy] = useState(false);
+
+  return (
+    <AuthShell
+      brand="KNOSHOP · 版本知识中台"
+      title="一份契约，驱动所有节点"
+      description="维护 OS、软件版本、服务包与脚本的解析关系，让执行体始终拿到可信的版本答案。"
+      features={[
+        { icon: <DatabaseOutlined />, text: 'OS / 软件版本矩阵统一维护' },
+        { icon: <ApiOutlined />, text: '解析服务与生产环境同源' },
+        { icon: <SafetyCertificateOutlined />, text: '写操作全程审计留痕' }
+      ]}
+      terminal={[
+        '$ kshop-admin resolve --check',
+        '  › catalog ......... loaded',
+        '  › pack standard ... valid',
+        '  › audit ........... enabled'
+      ]}
+    >
+      <Card className="auth-card" title="登录中台管理端">
+        <Typography.Paragraph type="secondary">
+          仅限内部人员使用，请勿对公网匿名开放。
+        </Typography.Paragraph>
+        <Form
+          layout="vertical"
+          requiredMark={false}
+          onFinish={async (values) => {
+            setBusy(true);
+            setError(undefined);
+            try {
+              await adminApi.login(values.username, values.password);
+              navigate('/overview', { replace: true });
+            } catch (caught) {
+              setError(caught instanceof Error ? caught.message : String(caught));
+            } finally {
+              setBusy(false);
+            }
+          }}
+        >
+          {error ? <Alert type="error" showIcon title={error} style={{ marginBottom: 16 }} /> : null}
+          <Form.Item name="username" label="账号" rules={[{ required: true }]}><Input size="large" autoComplete="username" placeholder="请输入管理员账号" /></Form.Item>
+          <Form.Item name="password" label="密码" rules={[{ required: true }]}><Input.Password size="large" autoComplete="current-password" placeholder="请输入密码" /></Form.Item>
+          <Button type="primary" htmlType="submit" block size="large" loading={busy}>登录管理端</Button>
+        </Form>
+      </Card>
+    </AuthShell>
+  );
+}

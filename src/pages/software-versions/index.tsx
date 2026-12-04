@@ -1,1 +1,136 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgQXBwLCBCdXR0b24sIEZvcm0sIElucHV0LCBNb2RhbCwgU2VsZWN0LCBTcGFjZSwgU3dpdGNoLCBUYWJsZSwgVGFnIH0gZnJvbSAnYW50ZCc7CmltcG9ydCB7IFBhZ2VDb250YWluZXIgfSBmcm9tICdAYW50LWRlc2lnbi9wcm8tY29tcG9uZW50cyc7CmltcG9ydCB0eXBlIHsgQ29sdW1uc1R5cGUgfSBmcm9tICdhbnRkL2VzL3RhYmxlJzsKaW1wb3J0IHsgYWRtaW5BcGksIHR5cGUgT3NSZWxlYXNlUm93LCB0eXBlIFNvZnR3YXJlVmVyc2lvblJvdyB9IGZyb20gJy4uLy4uL3NlcnZpY2VzL2FwaSc7Cgpjb25zdCBtZXRob2RzID0gWydhcHQnLCAneXVtJywgJ2FwaycsICd0YXJiYWxsJywgJ2JpbmFyeScsICdidW5kbGVkJ107CgpleHBvcnQgZnVuY3Rpb24gU29mdHdhcmVWZXJzaW9uc1BhZ2UoKSB7CiAgY29uc3QgeyBtZXNzYWdlLCBtb2RhbCB9ID0gQXBwLnVzZUFwcCgpOwogIGNvbnN0IFtyb3dzLCBzZXRSb3dzXSA9IHVzZVN0YXRlPFNvZnR3YXJlVmVyc2lvblJvd1tdPihbXSk7CiAgY29uc3QgW29zZXMsIHNldE9zZXNdID0gdXNlU3RhdGU8T3NSZWxlYXNlUm93W10+KFtdKTsKICBjb25zdCBbb3Blbiwgc2V0T3Blbl0gPSB1c2VTdGF0ZShmYWxzZSk7CiAgY29uc3QgW2VkaXRpbmcsIHNldEVkaXRpbmddID0gdXNlU3RhdGU8U29mdHdhcmVWZXJzaW9uUm93PigpOwogIGNvbnN0IFtmb3JtXSA9IEZvcm0udXNlRm9ybTxTb2Z0d2FyZVZlcnNpb25Sb3c+KCk7CgogIGNvbnN0IGxvYWQgPSAoKSA9PiBQcm9taXNlLmFsbChbYWRtaW5BcGkuc29mdHdhcmVWZXJzaW9ucygpLCBhZG1pbkFwaS5vc1JlbGVhc2VzKCldKQogICAgLnRoZW4oKFt2ZXJzaW9ucywgb3NSb3dzXSkgPT4geyBzZXRSb3dzKHZlcnNpb25zKTsgc2V0T3Nlcyhvc1Jvd3MpOyB9KQogICAgLmNhdGNoKChlcnJvcikgPT4gbWVzc2FnZS5lcnJvcihTdHJpbmcoZXJyb3IpKSk7CiAgdXNlRWZmZWN0KCgpID0+IHsgbG9hZCgpOyB9LCBbXSk7CgogIGNvbnN0IHNhdmUgPSBhc3luYyAocm93OiBTb2Z0d2FyZVZlcnNpb25Sb3cpID0+IHsKICAgIHRyeSB7CiAgICAgIGlmIChyb3cuaWQpIGF3YWl0IGFkbWluQXBpLnVwZGF0ZVNvZnR3YXJlVmVyc2lvbihyb3cuaWQsIHJvdyk7CiAgICAgIGVsc2UgYXdhaXQgYWRtaW5BcGkuY3JlYXRlU29mdHdhcmVWZXJzaW9uKHJvdyk7CiAgICAgIG1lc3NhZ2Uuc3VjY2Vzcygn5bey5L+d5a2YJyk7CiAgICAgIHNldE9wZW4oZmFsc2UpOyBsb2FkKCk7CiAgICB9IGNhdGNoIChlcnJvcikgeyBtZXNzYWdlLmVycm9yKFN0cmluZyhlcnJvcikpOyB9CiAgfTsKCiAgY29uc3Qgb3NMYWJlbCA9IChpZDogc3RyaW5nKSA9PiB7CiAgICBjb25zdCBvcyA9IG9zZXMuZmluZCgoaXRlbSkgPT4gaXRlbS5pZCA9PT0gaWQpOwogICAgcmV0dXJuIG9zID8gYCR7b3MuZmFtaWx5fSAke29zLnZlcnNpb259LyR7b3MuYXJjaH1gIDogaWQuc2xpY2UoMCwgOCk7CiAgfTsKCiAgY29uc3QgY29sdW1uczogQ29sdW1uc1R5cGU8U29mdHdhcmVWZXJzaW9uUm93PiA9IFsKICAgIHsgdGl0bGU6ICfova/ku7YnLCBkYXRhSW5kZXg6ICdzb2Z0d2FyZUtleScsIHJlbmRlcjogKHY6IHN0cmluZykgPT4gPFRhZz57dn08L1RhZz4gfSwKICAgIHsgdGl0bGU6ICdPUycsIGRhdGFJbmRleDogJ29zUmVsZWFzZUlkJywgcmVuZGVyOiAodjogc3RyaW5nKSA9PiBvc0xhYmVsKHYpIH0sCiAgICB7IHRpdGxlOiAn54mI5pysJywgZGF0YUluZGV4OiAndmVyc2lvbicgfSwKICAgIHsgdGl0bGU6ICfmlrnlvI8nLCBkYXRhSW5kZXg6ICdtZXRob2QnLCByZW5kZXI6ICh2OiBzdHJpbmcpID0+IDxUYWcgY29sb3I9ImN5YW4iPnt2fTwvVGFnPiB9LAogICAgeyB0aXRsZTogJ+adpea6kCcsIGRhdGFJbmRleDogJ3NvdXJjZScgfSwKICAgIHsgdGl0bGU6ICflj5HluIMnLCBkYXRhSW5kZXg6ICdwdWJsaXNoZWQnLCByZW5kZXI6ICh2OiBib29sZWFuLCByb3cpID0+IDxTd2l0Y2ggY2hlY2tlZD17dn0gb25DaGFuZ2U9eyhuZXh0KSA9PiBzYXZlKHsgLi4ucm93LCBwdWJsaXNoZWQ6IG5leHQgfSl9IC8+IH0sCiAgICB7CiAgICAgIHRpdGxlOiAn5pON5L2cJywga2V5OiAnYWN0aW9ucycsCiAgICAgIHJlbmRlcjogKF86IHVua25vd24sIHJvdykgPT4gKAogICAgICAgIDxTcGFjZT4KICAgICAgICAgIDxCdXR0b24gdHlwZT0ibGluayIgb25DbGljaz17KCkgPT4geyBzZXRFZGl0aW5nKHJvdyk7IGZvcm0uc2V0RmllbGRzVmFsdWUocm93KTsgc2V0T3Blbih0cnVlKTsgfX0+57yW6L6RPC9CdXR0b24+CiAgICAgICAgICA8QnV0dG9uIHR5cGU9ImxpbmsiIGRhbmdlciBvbkNsaWNrPXsoKSA9PiBtb2RhbC5jb25maXJtKHsgdGl0bGU6ICfliKDpmaTor6XniYjmnKzvvJ8nLCBvbk9rOiBhc3luYyAoKSA9PiB7IGF3YWl0IGFkbWluQXBpLmRlbGV0ZVNvZnR3YXJlVmVyc2lvbihyb3cuaWQhKTsgbG9hZCgpOyB9IH0pfT7liKDpmaQ8L0J1dHRvbj4KICAgICAgICA8L1NwYWNlPgogICAgICApCiAgICB9CiAgXTsKCiAgcmV0dXJuICgKICAgIDxQYWdlQ29udGFpbmVyCiAgICAgIGhlYWRlcj17ewogICAgICAgIHRpdGxlOiAn6L2v5Lu25LiO54mI5pysJywKICAgICAgICBleHRyYTogWzxCdXR0b24ga2V5PSJhZGQiIHR5cGU9InByaW1hcnkiIG9uQ2xpY2s9eygpID0+IHsgc2V0RWRpdGluZyh1bmRlZmluZWQpOyBmb3JtLnJlc2V0RmllbGRzKCk7IGZvcm0uc2V0RmllbGRzVmFsdWUoeyBtZXRob2Q6ICd0YXJiYWxsJywgcHVibGlzaGVkOiB0cnVlIH0pOyBzZXRPcGVuKHRydWUpOyB9fT7mlrDlop7niYjmnKw8L0J1dHRvbj5dCiAgICAgIH19CiAgICAgIGNvbnRlbnQ9IuacquWPkeW4g++8iHB1Ymxpc2hlZD1mYWxzZe+8ieeahOeJiOacrOS4jeWPguS4juino+aekCIKICAgID4KICAgICAgPFNwYWNlIGRpcmVjdGlvbj0idmVydGljYWwiIHNpemU9ezE2fSBzdHlsZT17eyB3aWR0aDogJzEwMCUnIH19PgogICAgICA8VGFibGUgcm93S2V5PSJpZCIgZGF0YVNvdXJjZT17cm93c30gY29sdW1ucz17Y29sdW1uc30gcGFnaW5hdGlvbj17eyBwYWdlU2l6ZTogMjAgfX0gc2Nyb2xsPXt7IHg6IDkwMCB9fSAvPgogICAgICA8TW9kYWwgdGl0bGU9e2VkaXRpbmcgPyAn57yW6L6R54mI5pysJyA6ICfmlrDlop7niYjmnKwnfSBvcGVuPXtvcGVufSBvbkNhbmNlbD17KCkgPT4gc2V0T3BlbihmYWxzZSl9IG9uT2s9e2FzeW5jICgpID0+IHNhdmUoYXdhaXQgZm9ybS52YWxpZGF0ZUZpZWxkcygpKX0+CiAgICAgICAgPEZvcm0gZm9ybT17Zm9ybX0gbGF5b3V0PSJ2ZXJ0aWNhbCI+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InNvZnR3YXJlS2V5IiBsYWJlbD0i6L2v5Lu2IGtleSIgcnVsZXM9e1t7IHJlcXVpcmVkOiB0cnVlIH1dfT48SW5wdXQgcGxhY2Vob2xkZXI9Im5naW54IiAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJvc1JlbGVhc2VJZCIgbGFiZWw9Ik9TIOihjCIgcnVsZXM9e1t7IHJlcXVpcmVkOiB0cnVlIH1dfT4KICAgICAgICAgICAgPFNlbGVjdCBvcHRpb25zPXtvc2VzLm1hcCgob3MpID0+ICh7IHZhbHVlOiBvcy5pZCwgbGFiZWw6IGAke29zLmZhbWlseX0gJHtvcy52ZXJzaW9ufS8ke29zLmFyY2h9YCB9KSl9IC8+CiAgICAgICAgICA8L0Zvcm0uSXRlbT4KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0idmVyc2lvbiIgbGFiZWw9IueJiOacrOWPtyIgcnVsZXM9e1t7IHJlcXVpcmVkOiB0cnVlIH1dfT48SW5wdXQgcGxhY2Vob2xkZXI9IjEuMjguMCIgLz48L0Zvcm0uSXRlbT4KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0ibWV0aG9kIiBsYWJlbD0i5a6J6KOF5pa55byPIiBydWxlcz17W3sgcmVxdWlyZWQ6IHRydWUgfV19PjxTZWxlY3Qgb3B0aW9ucz17bWV0aG9kcy5tYXAoKG0pID0+ICh7IHZhbHVlOiBtLCBsYWJlbDogbSB9KSl9IC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InNvdXJjZSIgbGFiZWw9Iuadpea6kCIgcnVsZXM9e1t7IHJlcXVpcmVkOiB0cnVlIH1dfT48SW5wdXQgcGxhY2Vob2xkZXI9Im5naW54Lm9yZyAvIGh0dHBzOi8vbm9kZWpzLm9yZyIgLz48L0Zvcm0uSXRlbT4KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0icGFja2FnZU5hbWUiIGxhYmVsPSLljIXlkI0iPjxJbnB1dCAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJ2ZW5kb3IiIGxhYmVsPSLljoLllYYiPjxJbnB1dCAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJub3RlcyIgbGFiZWw9IuWkh+azqCI+PElucHV0LlRleHRBcmVhIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InB1Ymxpc2hlZCIgbGFiZWw9IuW3suWPkeW4gyIgdmFsdWVQcm9wTmFtZT0iY2hlY2tlZCI+PFN3aXRjaCAvPjwvRm9ybS5JdGVtPgogICAgICAgIDwvRm9ybT4KICAgICAgPC9Nb2RhbD4KICAgICAgPC9TcGFjZT4KICAgIDwvUGFnZUNvbnRhaW5lcj4KICApOwp9Cg==
+import { useEffect, useState } from 'react';
+import { App, Button, Empty, Form, Input, Modal, Select, Space, Switch, Table, Tag, Typography } from 'antd';
+import { PageContainer } from '@ant-design/pro-components';
+import { SearchOutlined } from '@ant-design/icons';
+import type { ColumnsType } from 'antd/es/table';
+import { adminApi, type OsReleaseRow, type SoftwareVersionRow } from '../../services/api';
+
+const methods = ['apt', 'yum', 'apk', 'tarball', 'binary', 'bundled'];
+
+export function SoftwareVersionsPage() {
+  const { message, modal } = App.useApp();
+  const [rows, setRows] = useState<SoftwareVersionRow[]>([]);
+  const [oses, setOses] = useState<OsReleaseRow[]>([]);
+  const [keyword, setKeyword] = useState('');
+  const [published, setPublished] = useState<'all' | 'yes' | 'no'>('all');
+  const [open, setOpen] = useState(false);
+  const [editing, setEditing] = useState<SoftwareVersionRow>();
+  const [form] = Form.useForm<SoftwareVersionRow>();
+
+  const load = () => Promise.all([adminApi.softwareVersions(), adminApi.osReleases()])
+    .then(([versions, osRows]) => { setRows(versions); setOses(osRows); })
+    .catch((error) => message.error(String(error)));
+  useEffect(() => { load(); }, []);
+
+  const save = async (row: SoftwareVersionRow) => {
+    try {
+      if (row.id) await adminApi.updateSoftwareVersion(row.id, row);
+      else await adminApi.createSoftwareVersion(row);
+      message.success('已保存');
+      setOpen(false);
+      load();
+    } catch (error) { message.error(String(error)); }
+  };
+
+  const osLabel = (id: string) => {
+    const os = oses.find((item) => item.id === id);
+    return os ? `${os.family} ${os.version}/${os.arch}` : id.slice(0, 8);
+  };
+
+  const columns: ColumnsType<SoftwareVersionRow> = [
+    { title: '软件', dataIndex: 'softwareKey', render: (value: string) => <Tag>{value}</Tag> },
+    { title: 'OS', dataIndex: 'osReleaseId', render: (value: string) => osLabel(value) },
+    { title: '版本', dataIndex: 'version', render: (value: string) => <span className="app-mono">{value}</span> },
+    { title: '方式', dataIndex: 'method', render: (value: string) => <Tag color="cyan">{value}</Tag> },
+    { title: '来源', dataIndex: 'source' },
+    { title: '发布', dataIndex: 'published', render: (value: boolean, row) => <Switch checked={value} onChange={(next) => save({ ...row, published: next })} /> },
+    {
+      title: '操作', key: 'actions',
+      render: (_: unknown, row) => (
+        <Space size={0}>
+          <Button type="link" onClick={() => { setEditing(row); form.setFieldsValue(row); setOpen(true); }}>编辑</Button>
+          <Button type="link" danger onClick={() => modal.confirm({
+            title: '删除该版本？',
+            onOk: async () => { await adminApi.deleteSoftwareVersion(row.id!); load(); }
+          })}>删除</Button>
+        </Space>
+      )
+    }
+  ];
+
+  const normalized = keyword.trim().toLowerCase();
+  const dataSource = rows.filter((row) => {
+    const matchesKeyword = !normalized || `${row.softwareKey} ${row.version} ${row.source} ${osLabel(row.osReleaseId)}`.toLowerCase().includes(normalized);
+    const matchesPublished = published === 'all' || (published === 'yes' ? row.published : !row.published);
+    return matchesKeyword && matchesPublished;
+  });
+
+  return (
+    <PageContainer
+      header={{
+        title: '软件与版本',
+        extra: [
+          <Input
+            key="search"
+            allowClear
+            prefix={<SearchOutlined />}
+            placeholder="搜索软件 / 版本"
+            value={keyword}
+            onChange={(event) => setKeyword(event.target.value)}
+            style={{ width: 200 }}
+          />,
+          <Button key="add" type="primary" onClick={() => {
+            setEditing(undefined);
+            form.resetFields();
+            form.setFieldsValue({ method: 'tarball', published: true });
+            setOpen(true);
+          }}>新增版本</Button>
+        ]
+      }}
+      subTitle={`共 ${rows.length} 条版本 · ${rows.filter((row) => row.published).length} 条已发布`}
+      content="未发布（published=false）的版本不参与解析；切换发布状态会立即使缓存失效"
+      tabList={[
+        { key: 'all', tab: '全部' },
+        { key: 'yes', tab: '已发布' },
+        { key: 'no', tab: '未发布' }
+      ]}
+      tabActiveKey={published}
+      onTabChange={(key) => setPublished(key as 'all' | 'yes' | 'no')}
+      footer={[
+        <Typography.Text key="hint" type="secondary">
+          提示：版本发布状态变更会立即失效解析缓存，请确认版本信息无误后再切换。
+        </Typography.Text>
+      ]}
+    >
+      <Table
+        rowKey="id"
+        dataSource={dataSource}
+        columns={columns}
+        pagination={{ pageSize: 20, showTotal: (total) => `共 ${total} 条版本` }}
+        locale={{ emptyText: <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} description="没有匹配的版本记录" /> }}
+        scroll={{ x: 900 }}
+      />
+      <Modal
+        title={editing ? '编辑版本' : '新增版本'}
+        open={open}
+        onCancel={() => setOpen(false)}
+        destroyOnHidden
+        onOk={async () => save(await form.validateFields())}
+      >
+        <Form form={form} layout="vertical" requiredMark={false}>
+          <Form.Item name="softwareKey" label="软件 key" rules={[{ required: true }]}><Input placeholder="nginx" /></Form.Item>
+          <Form.Item name="osReleaseId" label="OS 行" rules={[{ required: true }]}>
+            <Select options={oses.map((os) => ({ value: os.id, label: `${os.family} ${os.version}/${os.arch}` }))} />
+          </Form.Item>
+          <Form.Item name="version" label="版本号" rules={[{ required: true }]}><Input placeholder="1.28.0" /></Form.Item>
+          <Form.Item name="method" label="安装方式" rules={[{ required: true }]}><Select options={methods.map((item) => ({ value: item, label: item }))} /></Form.Item>
+          <Form.Item name="source" label="来源" rules={[{ required: true }]}><Input placeholder="nginx.org / https://nodejs.org" /></Form.Item>
+          <Form.Item name="packageName" label="包名"><Input /></Form.Item>
+          <Form.Item name="vendor" label="厂商"><Input /></Form.Item>
+          <Form.Item name="notes" label="备注"><Input.TextArea rows={3} /></Form.Item>
+          <Form.Item name="published" label="已发布" valuePropName="checked"><Switch /></Form.Item>
+        </Form>
+      </Modal>
+    </PageContainer>
+  );
+}

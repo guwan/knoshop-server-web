@@ -1,1 +1,81 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgQXBwLCBCdXR0b24sIEZvcm0sIElucHV0LCBNb2RhbCwgU2VsZWN0LCBTcGFjZSwgU3dpdGNoLCBUYWJsZSwgVHlwb2dyYXBoeSB9IGZyb20gJ2FudGQnOwppbXBvcnQgeyBQYWdlQ29udGFpbmVyIH0gZnJvbSAnQGFudC1kZXNpZ24vcHJvLWNvbXBvbmVudHMnOwppbXBvcnQgeyBhZG1pbkFwaSwgdHlwZSBTY3JpcHRSb3cgfSBmcm9tICcuLi8uLi9zZXJ2aWNlcy9hcGknOwoKdHlwZSBQYWNrID0geyBpZDogc3RyaW5nOyBjb2RlOiBzdHJpbmc7IG5hbWU6IHN0cmluZyB9OwoKZXhwb3J0IGZ1bmN0aW9uIFNjcmlwdHNQYWdlKCkgewogIGNvbnN0IHsgbWVzc2FnZSB9ID0gQXBwLnVzZUFwcCgpOwogIGNvbnN0IFtwYWNrcywgc2V0UGFja3NdID0gdXNlU3RhdGU8UGFja1tdPihbXSk7CiAgY29uc3QgW3BhY2tDb2RlLCBzZXRQYWNrQ29kZV0gPSB1c2VTdGF0ZSgnc3RhbmRhcmQnKTsKICBjb25zdCBbcm93cywgc2V0Um93c10gPSB1c2VTdGF0ZTxTY3JpcHRSb3dbXT4oW10pOwogIGNvbnN0IFtvcGVuLCBzZXRPcGVuXSA9IHVzZVN0YXRlKGZhbHNlKTsKICBjb25zdCBbZm9ybV0gPSBGb3JtLnVzZUZvcm08U2NyaXB0Um93ICYgeyBwdWJsaXNoZWQ6IGJvb2xlYW4gfT4oKTsKCiAgdXNlRWZmZWN0KCgpID0+IHsKICAgIGFkbWluQXBpLnBhY2tzKCkudGhlbigobGlzdCkgPT4geyBzZXRQYWNrcyhsaXN0IGFzIFBhY2tbXSk7IGlmIChsaXN0Lmxlbmd0aCA+IDApIHNldFBhY2tDb2RlKGxpc3RbMF0hLmNvZGUpOyB9KS5jYXRjaCgoKSA9PiB1bmRlZmluZWQpOwogIH0sIFtdKTsKICB1c2VFZmZlY3QoKCkgPT4geyBhZG1pbkFwaS5zY3JpcHRzKHBhY2tDb2RlKS50aGVuKHNldFJvd3MpLmNhdGNoKCgpID0+IHNldFJvd3MoW10pKTsgfSwgW3BhY2tDb2RlXSk7CgogIHJldHVybiAoCiAgICA8UGFnZUNvbnRhaW5lcgogICAgICBoZWFkZXI9e3sKICAgICAgICB0aXRsZTogJ+iEmuacrOeuoeeQhicsCiAgICAgICAgZXh0cmE6IFsKICAgICAgICAgIDxTZWxlY3Qga2V5PSJwYWNrIiB2YWx1ZT17cGFja0NvZGV9IG9uQ2hhbmdlPXtzZXRQYWNrQ29kZX0gc3R5bGU9e3sgd2lkdGg6IDE4MCB9fSBvcHRpb25zPXtwYWNrcy5tYXAoKHApID0+ICh7IHZhbHVlOiBwLmNvZGUsIGxhYmVsOiBwLm5hbWUgfSkpfSAvPiwKICAgICAgICAgIDxCdXR0b24ga2V5PSJhZGQiIHR5cGU9InByaW1hcnkiIG9uQ2xpY2s9eygpID0+IHsgZm9ybS5yZXNldEZpZWxkcygpOyBmb3JtLnNldEZpZWxkc1ZhbHVlKHsgcHVibGlzaGVkOiB0cnVlIH0pOyBzZXRPcGVuKHRydWUpOyB9fT7mlrDlop7ohJrmnKw8L0J1dHRvbj4KICAgICAgICBdCiAgICAgIH19CiAgICAgIGNvbnRlbnQ9InJlZiDlj6rlhYHorrggdGFnIOaIliBjb21taXQgc2hh77yb5qCh6aqM5ZKM5LiN5Yy56YWN5bCG57uI5q2i5L2c5LiaIgogICAgPgogICAgICA8U3BhY2UgZGlyZWN0aW9uPSJ2ZXJ0aWNhbCIgc2l6ZT17MTZ9IHN0eWxlPXt7IHdpZHRoOiAnMTAwJScgfX0+CiAgICAgIDxUYWJsZSByb3dLZXk9InNoYTI1NiIgZGF0YVNvdXJjZT17cm93c30gcGFnaW5hdGlvbj17ZmFsc2V9IGNvbHVtbnM9e1sKICAgICAgICB7IHRpdGxlOiAn5LuT5bqTJywgZGF0YUluZGV4OiAncmVwbycgfSwKICAgICAgICB7IHRpdGxlOiAncmVmJywgZGF0YUluZGV4OiAncmVmJyB9LAogICAgICAgIHsgdGl0bGU6ICfot6/lvoQnLCBkYXRhSW5kZXg6ICdwYXRoJyB9LAogICAgICAgIHsgdGl0bGU6ICdzaGEyNTYnLCBkYXRhSW5kZXg6ICdzaGEyNTYnLCByZW5kZXI6ICh2OiBzdHJpbmcpID0+IDxUeXBvZ3JhcGh5LlRleHQgY29kZT57di5zbGljZSgwLCAxNil94oCmPC9UeXBvZ3JhcGh5LlRleHQ+IH0sCiAgICAgICAgeyB0aXRsZTogJ+W3suWPkeW4gycsIGRhdGFJbmRleDogJ3B1Ymxpc2hlZEF0JywgcmVuZGVyOiAodj86IHN0cmluZykgPT4gdiA/ICfmmK8nIDogJ+WQpicgfQogICAgICBdfSAvPgogICAgICA8TW9kYWwgdGl0bGU9IuaWsOWinuiEmuacrCIgb3Blbj17b3Blbn0gb25DYW5jZWw9eygpID0+IHNldE9wZW4oZmFsc2UpfSBvbk9rPXthc3luYyAoKSA9PiB7CiAgICAgICAgY29uc3QgdmFsdWVzID0gYXdhaXQgZm9ybS52YWxpZGF0ZUZpZWxkcygpOwogICAgICAgIHRyeSB7IGF3YWl0IGFkbWluQXBpLmNyZWF0ZVNjcmlwdCh7IC4uLnZhbHVlcywgcGFja0NvZGUgfSk7IG1lc3NhZ2Uuc3VjY2Vzcygn5bey5L+d5a2YJyk7IHNldE9wZW4oZmFsc2UpOyBhZG1pbkFwaS5zY3JpcHRzKHBhY2tDb2RlKS50aGVuKHNldFJvd3MpOyB9CiAgICAgICAgY2F0Y2ggKGVycm9yKSB7IG1lc3NhZ2UuZXJyb3IoU3RyaW5nKGVycm9yKSk7IH0KICAgICAgfX0+CiAgICAgICAgPEZvcm0gZm9ybT17Zm9ybX0gbGF5b3V0PSJ2ZXJ0aWNhbCI+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InJlcG8iIGxhYmVsPSLku5PlupMiIHJ1bGVzPXtbeyByZXF1aXJlZDogdHJ1ZSB9XX0+PElucHV0IHBsYWNlaG9sZGVyPSJnaXRodWIuY29tL29yZy9rbm9zaG9wIiAvPjwvRm9ybS5JdGVtPgogICAgICAgICAgPEZvcm0uSXRlbSBuYW1lPSJyZWYiIGxhYmVsPSJyZWbvvIh0YWcg5oiWIGNvbW1pdCBzaGHvvIkiIHJ1bGVzPXtbeyByZXF1aXJlZDogdHJ1ZSB9XX0+PElucHV0IHBsYWNlaG9sZGVyPSJ2MC40LjIiIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InBhdGgiIGxhYmVsPSLohJrmnKzot6/lvoQiIHJ1bGVzPXtbeyByZXF1aXJlZDogdHJ1ZSB9XX0+PElucHV0IHBsYWNlaG9sZGVyPSJzY3JpcHRzL3BhY2tzL3N0YW5kYXJkL2luc3RhbGwuc2giIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgICA8Rm9ybS5JdGVtIG5hbWU9InNoYTI1NiIgbGFiZWw9InNoYTI1NiIgcnVsZXM9e1t7IHJlcXVpcmVkOiB0cnVlLCBsZW46IDY0IH1dfT48SW5wdXQgLz48L0Zvcm0uSXRlbT4KICAgICAgICAgIDxGb3JtLkl0ZW0gbmFtZT0icHVibGlzaGVkIiBsYWJlbD0i56uL5Y2z5Y+R5biDIiB2YWx1ZVByb3BOYW1lPSJjaGVja2VkIj48U3dpdGNoIC8+PC9Gb3JtLkl0ZW0+CiAgICAgICAgPC9Gb3JtPgogICAgICA8L01vZGFsPgogICAgICA8L1NwYWNlPgogICAgPC9QYWdlQ29udGFpbmVyPgogICk7Cn0K
+import { useEffect, useState } from 'react';
+import { App, Button, Empty, Form, Input, Modal, Select, Space, Switch, Table, Tag, Typography } from 'antd';
+import { PageContainer } from '@ant-design/pro-components';
+import { adminApi, type ScriptRow } from '../../services/api';
+
+type Pack = { id: string; code: string; name: string };
+
+export function ScriptsPage() {
+  const { message } = App.useApp();
+  const [packs, setPacks] = useState<Pack[]>([]);
+  const [packCode, setPackCode] = useState('standard');
+  const [rows, setRows] = useState<ScriptRow[]>([]);
+  const [open, setOpen] = useState(false);
+  const [form] = Form.useForm<ScriptRow & { published: boolean }>();
+
+  useEffect(() => {
+    adminApi.packs().then((list) => {
+      setPacks(list as Pack[]);
+      if (list.length > 0) setPackCode(list[0]!.code);
+    }).catch(() => undefined);
+  }, []);
+  useEffect(() => { adminApi.scripts(packCode).then(setRows).catch(() => setRows([])); }, [packCode]);
+
+  return (
+    <PageContainer
+      header={{
+        title: '脚本管理',
+        extra: [
+          <Select key="pack" value={packCode} onChange={setPackCode} style={{ width: 180 }} options={packs.map((pack) => ({ value: pack.code, label: pack.name }))} />,
+          <Button key="add" type="primary" onClick={() => { form.resetFields(); form.setFieldsValue({ published: true }); setOpen(true); }}>新增脚本</Button>
+        ]
+      }}
+      subTitle={`${packCode} · ${rows.length} 个脚本`}
+      content="ref 只允许 tag 或 commit sha；校验和不匹配将终止作业"
+      footer={[
+        <Typography.Text key="hint" type="secondary">
+          提示：新增脚本后请确认 sha256 与仓库产物一致，避免作业在执行阶段被终止。
+        </Typography.Text>
+      ]}
+    >
+      <Space orientation="vertical" size={16} style={{ width: '100%' }}>
+        <Table
+          rowKey="sha256"
+          dataSource={rows}
+          pagination={{ pageSize: 20, showTotal: (total) => `共 ${total} 个脚本` }}
+          locale={{ emptyText: <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} description="该服务包尚未关联脚本" /> }}
+          columns={[
+            { title: '仓库', dataIndex: 'repo' },
+            { title: 'ref', dataIndex: 'ref', render: (value: string) => <span className="app-mono">{value}</span> },
+            { title: '路径', dataIndex: 'path', render: (value: string) => <Typography.Text code>{value}</Typography.Text> },
+            { title: 'sha256', dataIndex: 'sha256', render: (value: string) => <Typography.Text code>{`${value.slice(0, 16)}…`}</Typography.Text> },
+            { title: '发布状态', dataIndex: 'publishedAt', render: (value?: string) => <Tag color={value ? 'success' : 'default'}>{value ? '已发布' : '草稿'}</Tag> }
+          ]}
+        />
+        <Modal
+          title="新增脚本"
+          open={open}
+          onCancel={() => setOpen(false)}
+          destroyOnHidden
+          onOk={async () => {
+            const values = await form.validateFields();
+            try {
+              await adminApi.createScript({ ...values, packCode });
+              message.success('已保存');
+              setOpen(false);
+              adminApi.scripts(packCode).then(setRows);
+            } catch (error) { message.error(String(error)); }
+          }}
+        >
+          <Form form={form} layout="vertical" requiredMark={false}>
+            <Form.Item name="repo" label="仓库" rules={[{ required: true }]}><Input placeholder="github.com/org/knoshop" /></Form.Item>
+            <Form.Item name="ref" label="ref（tag 或 commit sha）" rules={[{ required: true }]}><Input placeholder="v0.4.2" /></Form.Item>
+            <Form.Item name="path" label="脚本路径" rules={[{ required: true }]}><Input placeholder="scripts/packs/standard/install.sh" /></Form.Item>
+            <Form.Item name="sha256" label="sha256" rules={[{ required: true, len: 64 }]}><Input /></Form.Item>
+            <Form.Item name="published" label="立即发布" valuePropName="checked"><Switch /></Form.Item>
+          </Form>
+        </Modal>
+      </Space>
+    </PageContainer>
+  );
+}

@@ -1,1 +1,63 @@
-aW1wb3J0IHsgdXNlRWZmZWN0LCB1c2VTdGF0ZSB9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHsgQXBwLCBCdXR0b24sIFNwYWNlLCBUYWJsZSwgVGFnLCBUeXBvZ3JhcGh5IH0gZnJvbSAnYW50ZCc7CmltcG9ydCB7IFBhZ2VDb250YWluZXIgfSBmcm9tICdAYW50LWRlc2lnbi9wcm8tY29tcG9uZW50cyc7CmltcG9ydCB7IGFkbWluQXBpLCB0eXBlIEF1ZGl0Um93IH0gZnJvbSAnLi4vLi4vc2VydmljZXMvYXBpJzsKCmV4cG9ydCBmdW5jdGlvbiBBdWRpdExvZ3NQYWdlKCkgewogIGNvbnN0IHsgbWVzc2FnZSB9ID0gQXBwLnVzZUFwcCgpOwogIGNvbnN0IFtyb3dzLCBzZXRSb3dzXSA9IHVzZVN0YXRlPEF1ZGl0Um93W10+KFtdKTsKICBjb25zdCBsb2FkID0gKCkgPT4gYWRtaW5BcGkuYXVkaXRMb2dzKCkudGhlbihzZXRSb3dzKS5jYXRjaCgoZXJyb3IpID0+IG1lc3NhZ2UuZXJyb3IoU3RyaW5nKGVycm9yKSkpOwogIHVzZUVmZmVjdCgoKSA9PiB7IGxvYWQoKTsgfSwgW10pOwoKICByZXR1cm4gKAogICAgPFBhZ2VDb250YWluZXIKICAgICAgaGVhZGVyPXt7IHRpdGxlOiAn5a6h6K6h5pel5b+XJywgZXh0cmE6IFs8QnV0dG9uIGtleT0icmVsb2FkIiBvbkNsaWNrPXtsb2FkfT7liLfmlrA8L0J1dHRvbj5dIH19CiAgICAgIGNvbnRlbnQ9IuaJgOacieWGmeaTjeS9nOS4juino+aekOivt+axguWdh+eVmeeXlSIKICAgID4KICAgICAgPFNwYWNlIGRpcmVjdGlvbj0idmVydGljYWwiIHNpemU9ezE2fSBzdHlsZT17eyB3aWR0aDogJzEwMCUnIH19PgogICAgICA8VGFibGUgcm93S2V5PSJpZCIgZGF0YVNvdXJjZT17cm93c30gcGFnaW5hdGlvbj17eyBwYWdlU2l6ZTogMjAgfX0gY29sdW1ucz17WwogICAgICAgIHsgdGl0bGU6ICfml7bpl7QnLCBkYXRhSW5kZXg6ICd0cycsIHJlbmRlcjogKHY6IHN0cmluZykgPT4gbmV3IERhdGUodikudG9Mb2NhbGVTdHJpbmcoKSB9LAogICAgICAgIHsgdGl0bGU6ICfmk43kvZzkuronLCBkYXRhSW5kZXg6ICdvcGVyYXRvcicgfSwKICAgICAgICB7IHRpdGxlOiAn5Yqo5L2cJywgZGF0YUluZGV4OiAnYWN0aW9uJywgcmVuZGVyOiAodjogc3RyaW5nKSA9PiA8VGFnIGNvbG9yPXt2LmluY2x1ZGVzKCdkZWxldGUnKSA/ICdyZWQnIDogJ2JsdWUnfT57dn08L1RhZz4gfSwKICAgICAgICB7IHRpdGxlOiAn55uu5qCHJywgZGF0YUluZGV4OiAndGFyZ2V0JyB9LAogICAgICAgIHsgdGl0bGU6ICflj5jmm7TlkI4nLCBkYXRhSW5kZXg6ICdhZnRlckpzb24nLCByZW5kZXI6ICh2Pzogc3RyaW5nKSA9PiB2ID8gPFR5cG9ncmFwaHkuVGV4dCBjb2RlIGVsbGlwc2lzPnt2LnNsaWNlKDAsIDEyMCl9PC9UeXBvZ3JhcGh5LlRleHQ+IDogJy0nIH0KICAgICAgXX0gc2Nyb2xsPXt7IHg6IDkwMCB9fSAvPgogICAgICA8L1NwYWNlPgogICAgPC9QYWdlQ29udGFpbmVyPgogICk7Cn0K
+import { useEffect, useState } from 'react';
+import { Button, Empty, Input, Space, Table, Tag, Typography } from 'antd';
+import { PageContainer } from '@ant-design/pro-components';
+import { SearchOutlined } from '@ant-design/icons';
+import { adminApi, type AuditRow } from '../../services/api';
+
+export function AuditLogsPage() {
+  const [rows, setRows] = useState<AuditRow[]>([]);
+  const [keyword, setKeyword] = useState('');
+  const load = () => adminApi.auditLogs().then(setRows).catch(() => setRows([]));
+  useEffect(() => { load(); }, []);
+
+  const normalized = keyword.trim().toLowerCase();
+  const dataSource = normalized
+    ? rows.filter((row) => `${row.operator} ${row.action} ${row.target}`.toLowerCase().includes(normalized))
+    : rows;
+
+  return (
+    <PageContainer
+      header={{
+        title: '审计日志',
+        extra: [
+          <Input
+            key="search"
+            allowClear
+            prefix={<SearchOutlined />}
+            placeholder="搜索操作人 / 动作"
+            value={keyword}
+            onChange={(event) => setKeyword(event.target.value)}
+            style={{ width: 220 }}
+          />,
+          <Button key="reload" onClick={load}>刷新</Button>
+        ]
+      }}
+      subTitle={`已加载 ${rows.length} 条记录`}
+      content="所有写操作与解析请求均留痕；默认展示最近 100 条"
+      footer={[
+        <Typography.Text key="hint" type="secondary">
+          提示：日志按时间倒序展示，关键词匹配操作人、动作与目标。
+        </Typography.Text>
+      ]}
+    >
+      <Space orientation="vertical" size={16} style={{ width: '100%' }}>
+        <Table
+          rowKey="id"
+          dataSource={dataSource}
+          pagination={{ pageSize: 20, showTotal: (total) => `共 ${total} 条日志` }}
+          locale={{ emptyText: <Empty image={Empty.PRESENTED_IMAGE_SIMPLE} description={normalized ? '没有匹配的日志' : '暂无审计记录'} /> }}
+          columns={[
+            { title: '时间', dataIndex: 'ts', render: (value: string) => new Date(value).toLocaleString() },
+            { title: '操作人', dataIndex: 'operator' },
+            { title: '动作', dataIndex: 'action', render: (value: string) => <Tag color={value.includes('delete') ? 'error' : 'blue'}>{value}</Tag> },
+            { title: '目标', dataIndex: 'target' },
+            { title: '变更后', dataIndex: 'afterJson', render: (value?: string) => value
+              ? <Typography.Text code ellipsis>{value.slice(0, 120)}</Typography.Text>
+              : '-' }
+          ]}
+          scroll={{ x: 900 }}
+        />
+      </Space>
+    </PageContainer>
+  );
+}

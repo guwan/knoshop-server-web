@@ -1,1 +1,95 @@
-Y29uc3QgQUNDRVNTX0tFWSA9ICdrbnNob3AtYWRtaW4tYWNjZXNzJzsKY29uc3QgUkVGUkVTSF9LRVkgPSAna25zaG9wLWFkbWluLXJlZnJlc2gnOwoKZXhwb3J0IGNsYXNzIEFkbWluUmVxdWVzdEVycm9yIGV4dGVuZHMgRXJyb3IgewogIGNvbnN0cnVjdG9yKHB1YmxpYyByZWFkb25seSBjb2RlOiBzdHJpbmcsIG1lc3NhZ2U6IHN0cmluZywgcHVibGljIHJlYWRvbmx5IHN0YXR1czogbnVtYmVyKSB7CiAgICBzdXBlcihtZXNzYWdlKTsKICB9Cn0KCmV4cG9ydCBpbnRlcmZhY2UgT3NSZWxlYXNlUm93IHsKICBpZD86IHN0cmluZzsgZmFtaWx5OiBzdHJpbmc7IHZlcnNpb246IHN0cmluZzsgYXJjaDogc3RyaW5nOyBjb2RlbmFtZT86IHN0cmluZzsgZW9sRGF0ZT86IHN0cmluZzsgZW5hYmxlZDogYm9vbGVhbjsKfQpleHBvcnQgaW50ZXJmYWNlIFNvZnR3YXJlVmVyc2lvblJvdyB7CiAgaWQ/OiBzdHJpbmc7IHNvZnR3YXJlS2V5OiBzdHJpbmc7IG9zUmVsZWFzZUlkOiBzdHJpbmc7IHZlcnNpb246IHN0cmluZzsgbWV0aG9kOiBzdHJpbmc7IHNvdXJjZTogc3RyaW5nOwogIHBhY2thZ2VOYW1lPzogc3RyaW5nOyB2ZW5kb3I/OiBzdHJpbmc7IG5vdGVzPzogc3RyaW5nOyBwdWJsaXNoZWQ6IGJvb2xlYW47Cn0KZXhwb3J0IGludGVyZmFjZSBTY3JpcHRSb3cgeyByZXBvOiBzdHJpbmc7IHJlZjogc3RyaW5nOyBwYXRoOiBzdHJpbmc7IHNoYTI1Njogc3RyaW5nOyBwdWJsaXNoZWRBdD86IHN0cmluZyB9CmV4cG9ydCBpbnRlcmZhY2UgQXVkaXRSb3cgeyBpZDogc3RyaW5nOyBvcGVyYXRvcjogc3RyaW5nOyBhY3Rpb246IHN0cmluZzsgdGFyZ2V0OiBzdHJpbmc7IGJlZm9yZUpzb24/OiBzdHJpbmc7IGFmdGVySnNvbj86IHN0cmluZzsgdHM6IHN0cmluZyB9CgpleHBvcnQgZnVuY3Rpb24gaXNMb2dnZWRJbigpOiBib29sZWFuIHsKICByZXR1cm4gQm9vbGVhbihsb2NhbFN0b3JhZ2UuZ2V0SXRlbShBQ0NFU1NfS0VZKSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBzZXRUb2tlbnMoYWNjZXNzOiBzdHJpbmcsIHJlZnJlc2g6IHN0cmluZyk6IHZvaWQgewogIGxvY2FsU3RvcmFnZS5zZXRJdGVtKEFDQ0VTU19LRVksIGFjY2Vzcyk7CiAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oUkVGUkVTSF9LRVksIHJlZnJlc2gpOwp9CgpleHBvcnQgZnVuY3Rpb24gY2xlYXJUb2tlbnMoKTogdm9pZCB7CiAgbG9jYWxTdG9yYWdlLnJlbW92ZUl0ZW0oQUNDRVNTX0tFWSk7CiAgbG9jYWxTdG9yYWdlLnJlbW92ZUl0ZW0oUkVGUkVTSF9LRVkpOwp9Cgphc3luYyBmdW5jdGlvbiByYXcocGF0aDogc3RyaW5nLCBpbml0OiBSZXF1ZXN0SW5pdCA9IHt9LCBhdXRoZW50aWNhdGVkID0gdHJ1ZSk6IFByb21pc2U8UmVzcG9uc2U+IHsKICBjb25zdCBoZWFkZXJzOiBSZWNvcmQ8c3RyaW5nLCBzdHJpbmc+ID0geyAnQ29udGVudC1UeXBlJzogJ2FwcGxpY2F0aW9uL2pzb24nLCAuLi4oaW5pdC5oZWFkZXJzIGFzIFJlY29yZDxzdHJpbmcsIHN0cmluZz4gPz8ge30pIH07CiAgaWYgKGF1dGhlbnRpY2F0ZWQpIHsKICAgIGNvbnN0IHRva2VuID0gbG9jYWxTdG9yYWdlLmdldEl0ZW0oQUNDRVNTX0tFWSk7CiAgICBpZiAodG9rZW4pIGhlYWRlcnMuQXV0aG9yaXphdGlvbiA9IGBCZWFyZXIgJHt0b2tlbn1gOwogIH0KICByZXR1cm4gZmV0Y2goYC9hcGkvdjEke3BhdGh9YCwgeyAuLi5pbml0LCBoZWFkZXJzIH0pOwp9Cgphc3luYyBmdW5jdGlvbiByZXF1ZXN0PFQ+KHBhdGg6IHN0cmluZywgaW5pdDogUmVxdWVzdEluaXQgPSB7fSwgYXV0aGVudGljYXRlZCA9IHRydWUpOiBQcm9taXNlPFQ+IHsKICBsZXQgcmVzcG9uc2UgPSBhd2FpdCByYXcocGF0aCwgaW5pdCwgYXV0aGVudGljYXRlZCk7CiAgaWYgKHJlc3BvbnNlLnN0YXR1cyA9PT0gNDAxICYmIGF1dGhlbnRpY2F0ZWQpIHsKICAgIGNvbnN0IHJlZnJlc2ggPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShSRUZSRVNIX0tFWSk7CiAgICBpZiAocmVmcmVzaCkgewogICAgICBjb25zdCByZW5ld2VkID0gYXdhaXQgZmV0Y2goJy9hcGkvdjEvYWRtaW4vYXV0aC9yZWZyZXNoJywgewogICAgICAgIG1ldGhvZDogJ1BPU1QnLAogICAgICAgIGhlYWRlcnM6IHsgJ0NvbnRlbnQtVHlwZSc6ICdhcHBsaWNhdGlvbi9qc29uJyB9LAogICAgICAgIGJvZHk6IEpTT04uc3RyaW5naWZ5KHsgcmVmcmVzaFRva2VuOiByZWZyZXNoIH0pCiAgICAgIH0pOwogICAgICBpZiAocmVuZXdlZC5vaykgewogICAgICAgIGNvbnN0IHRva2VucyA9IGF3YWl0IHJlbmV3ZWQuanNvbigpIGFzIHsgYWNjZXNzVG9rZW46IHN0cmluZzsgcmVmcmVzaFRva2VuOiBzdHJpbmcgfTsKICAgICAgICBzZXRUb2tlbnModG9rZW5zLmFjY2Vzc1Rva2VuLCB0b2tlbnMucmVmcmVzaFRva2VuKTsKICAgICAgICByZXNwb25zZSA9IGF3YWl0IHJhdyhwYXRoLCBpbml0LCBhdXRoZW50aWNhdGVkKTsKICAgICAgfQogICAgfQogIH0KICBpZiAoIXJlc3BvbnNlLm9rKSB7CiAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVzcG9uc2UuanNvbigpLmNhdGNoKCgpID0+ICh7fSkpIGFzIHsgY29kZT86IHN0cmluZzsgbWVzc2FnZT86IHN0cmluZyB9OwogICAgaWYgKHJlc3BvbnNlLnN0YXR1cyA9PT0gNDAxKSBjbGVhclRva2VucygpOwogICAgdGhyb3cgbmV3IEFkbWluUmVxdWVzdEVycm9yKGJvZHkuY29kZSA/PyAnS1NILTUwMDAnLCBib2R5Lm1lc3NhZ2UgPz8gYEhUVFAgJHtyZXNwb25zZS5zdGF0dXN9YCwgcmVzcG9uc2Uuc3RhdHVzKTsKICB9CiAgcmV0dXJuIHJlc3BvbnNlLmpzb24oKSBhcyBQcm9taXNlPFQ+Owp9CgpmdW5jdGlvbiBqc29uQm9keShkYXRhOiB1bmtub3duKTogUmVxdWVzdEluaXQgewogIHJldHVybiB7IG1ldGhvZDogJ1BPU1QnLCBib2R5OiBKU09OLnN0cmluZ2lmeShkYXRhKSB9Owp9CgpleHBvcnQgY29uc3QgYWRtaW5BcGkgPSB7CiAgbG9naW46IGFzeW5jICh1c2VybmFtZTogc3RyaW5nLCBwYXNzd29yZDogc3RyaW5nKSA9PiB7CiAgICBjb25zdCB0b2tlbnMgPSBhd2FpdCByZXF1ZXN0PHsgYWNjZXNzVG9rZW46IHN0cmluZzsgcmVmcmVzaFRva2VuOiBzdHJpbmcgfT4oJy9hZG1pbi9hdXRoL2xvZ2luJywganNvbkJvZHkoeyB1c2VybmFtZSwgcGFzc3dvcmQgfSksIGZhbHNlKTsKICAgIHNldFRva2Vucyh0b2tlbnMuYWNjZXNzVG9rZW4sIHRva2Vucy5yZWZyZXNoVG9rZW4pOwogIH0sCiAgb3NSZWxlYXNlczogKCkgPT4gcmVxdWVzdDxPc1JlbGVhc2VSb3dbXT4oJy9hZG1pbi9vcy1yZWxlYXNlcycpLAogIGNyZWF0ZU9zUmVsZWFzZTogKHJvdzogT3NSZWxlYXNlUm93KSA9PiByZXF1ZXN0PE9zUmVsZWFzZVJvdz4oJy9hZG1pbi9vcy1yZWxlYXNlcycsIGpzb25Cb2R5KHJvdykpLAogIHVwZGF0ZU9zUmVsZWFzZTogKGlkOiBzdHJpbmcsIHJvdzogT3NSZWxlYXNlUm93KSA9PiByZXF1ZXN0PE9zUmVsZWFzZVJvdz4oYC9hZG1pbi9vcy1yZWxlYXNlcy8ke2lkfWAsIHsgbWV0aG9kOiAnUFVUJywgYm9keTogSlNPTi5zdHJpbmdpZnkocm93KSB9KSwKICBkZWxldGVPc1JlbGVhc2U6IChpZDogc3RyaW5nKSA9PiByZXF1ZXN0PHsgb2s6IGJvb2xlYW4gfT4oYC9hZG1pbi9vcy1yZWxlYXNlcy8ke2lkfWAsIHsgbWV0aG9kOiAnREVMRVRFJyB9KSwKCiAgc29mdHdhcmVWZXJzaW9uczogKCkgPT4gcmVxdWVzdDxTb2Z0d2FyZVZlcnNpb25Sb3dbXT4oJy9hZG1pbi9zb2Z0d2FyZS12ZXJzaW9ucycpLAogIGNyZWF0ZVNvZnR3YXJlVmVyc2lvbjogKHJvdzogU29mdHdhcmVWZXJzaW9uUm93KSA9PiByZXF1ZXN0PFNvZnR3YXJlVmVyc2lvblJvdz4oJy9hZG1pbi9zb2Z0d2FyZS12ZXJzaW9ucycsIGpzb25Cb2R5KHJvdykpLAogIHVwZGF0ZVNvZnR3YXJlVmVyc2lvbjogKGlkOiBzdHJpbmcsIHJvdzogU29mdHdhcmVWZXJzaW9uUm93KSA9PiByZXF1ZXN0PFNvZnR3YXJlVmVyc2lvblJvdz4oYC9hZG1pbi9zb2Z0d2FyZS12ZXJzaW9ucy8ke2lkfWAsIHsgbWV0aG9kOiAnUFVUJywgYm9keTogSlNPTi5zdHJpbmdpZnkocm93KSB9KSwKICBkZWxldGVTb2Z0d2FyZVZlcnNpb246IChpZDogc3RyaW5nKSA9PiByZXF1ZXN0PHsgb2s6IGJvb2xlYW4gfT4oYC9hZG1pbi9zb2Z0d2FyZS12ZXJzaW9ucy8ke2lkfWAsIHsgbWV0aG9kOiAnREVMRVRFJyB9KSwKCiAgcGFja3M6ICgpID0+IHJlcXVlc3Q8QXJyYXk8eyBpZDogc3RyaW5nOyBjb2RlOiBzdHJpbmc7IG5hbWU6IHN0cmluZzsgZGVzY3JpcHRpb24/OiBzdHJpbmc7IGVuYWJsZWQ6IGJvb2xlYW4gfT4+KCcvYWRtaW4vcGFja3MnKSwKICB0b2dnbGVQYWNrOiAoaWQ6IHN0cmluZywgZW5hYmxlZDogYm9vbGVhbikgPT4gcmVxdWVzdDx7IG9rOiBib29sZWFuIH0+KGAvYWRtaW4vcGFja3MvJHtpZH0vZW5hYmxlZD9lbmFibGVkPSR7ZW5hYmxlZH1gLCB7IG1ldGhvZDogJ1BVVCcgfSksCiAgc2NyaXB0czogKHBhY2tDb2RlOiBzdHJpbmcpID0+IHJlcXVlc3Q8U2NyaXB0Um93W10+KGAvYWRtaW4vc2NyaXB0cz9wYWNrQ29kZT0ke2VuY29kZVVSSUNvbXBvbmVudChwYWNrQ29kZSl9YCksCiAgY3JlYXRlU2NyaXB0OiAocm93OiBTY3JpcHRSb3cgJiB7IHBhY2tDb2RlOiBzdHJpbmc7IHB1Ymxpc2hlZDogYm9vbGVhbiB9KSA9PiByZXF1ZXN0PHsgaWQ6IHN0cmluZyB9PignL2FkbWluL3NjcmlwdHMnLCBqc29uQm9keShyb3cpKSwKCiAgcmVzb2x2ZVRlc3Q6IChkYXRhOiB7IG9zRmFtaWx5OiBzdHJpbmc7IG9zVmVyc2lvbjogc3RyaW5nOyBhcmNoOiBzdHJpbmc7IHBhY2tDb2RlOiBzdHJpbmcgfSkgPT4KICAgIHJlcXVlc3Q8dW5rbm93bj4oJy9hZG1pbi9yZXNvbHZlL3Rlc3QnLCBqc29uQm9keShkYXRhKSksCiAgYXVkaXRMb2dzOiAoKSA9PiByZXF1ZXN0PEF1ZGl0Um93W10+KCcvYWRtaW4vYXVkaXQtbG9ncz9zaXplPTEwMCcpCn07Cg==
+const ACCESS_KEY = 'knshop-admin-access';
+const REFRESH_KEY = 'knshop-admin-refresh';
+
+export class AdminRequestError extends Error {
+  constructor(public readonly code: string, message: string, public readonly status: number) {
+    super(message);
+  }
+}
+
+export interface OsReleaseRow {
+  id?: string; family: string; version: string; arch: string; codename?: string; eolDate?: string; enabled: boolean;
+}
+export interface SoftwareVersionRow {
+  id?: string; softwareKey: string; osReleaseId: string; version: string; method: string; source: string;
+  packageName?: string; vendor?: string; notes?: string; published: boolean;
+}
+export interface ScriptRow { repo: string; ref: string; path: string; sha256: string; publishedAt?: string }
+export interface AuditRow { id: string; operator: string; action: string; target: string; beforeJson?: string; afterJson?: string; ts: string }
+
+export function isLoggedIn(): boolean {
+  return Boolean(localStorage.getItem(ACCESS_KEY));
+}
+
+export function setTokens(access: string, refresh: string): void {
+  localStorage.setItem(ACCESS_KEY, access);
+  localStorage.setItem(REFRESH_KEY, refresh);
+}
+
+export function clearTokens(): void {
+  localStorage.removeItem(ACCESS_KEY);
+  localStorage.removeItem(REFRESH_KEY);
+}
+
+async function raw(path: string, init: RequestInit = {}, authenticated = true): Promise<Response> {
+  const headers: Record<string, string> = { 'Content-Type': 'application/json', ...(init.headers as Record<string, string> ?? {}) };
+  if (authenticated) {
+    const token = localStorage.getItem(ACCESS_KEY);
+    if (token) headers.Authorization = `Bearer ${token}`;
+  }
+  return fetch(`/api/v1${path}`, { ...init, headers });
+}
+
+async function request<T>(path: string, init: RequestInit = {}, authenticated = true): Promise<T> {
+  let response = await raw(path, init, authenticated);
+  if (response.status === 401 && authenticated) {
+    const refresh = localStorage.getItem(REFRESH_KEY);
+    if (refresh) {
+      const renewed = await fetch('/api/v1/admin/auth/refresh', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ refreshToken: refresh })
+      });
+      if (renewed.ok) {
+        const tokens = await renewed.json() as { accessToken: string; refreshToken: string };
+        setTokens(tokens.accessToken, tokens.refreshToken);
+        response = await raw(path, init, authenticated);
+      }
+    }
+  }
+  if (!response.ok) {
+    const body = await response.json().catch(() => ({})) as { code?: string; message?: string };
+    if (response.status === 401) clearTokens();
+    throw new AdminRequestError(body.code ?? 'KSH-5000', body.message ?? `HTTP ${response.status}`, response.status);
+  }
+  return response.json() as Promise<T>;
+}
+
+function jsonBody(data: unknown): RequestInit {
+  return { method: 'POST', body: JSON.stringify(data) };
+}
+
+export const adminApi = {
+  login: async (username: string, password: string) => {
+    const tokens = await request<{ accessToken: string; refreshToken: string }>('/admin/auth/login', jsonBody({ username, password }), false);
+    setTokens(tokens.accessToken, tokens.refreshToken);
+  },
+  osReleases: () => request<OsReleaseRow[]>('/admin/os-releases'),
+  createOsRelease: (row: OsReleaseRow) => request<OsReleaseRow>('/admin/os-releases', jsonBody(row)),
+  updateOsRelease: (id: string, row: OsReleaseRow) => request<OsReleaseRow>(`/admin/os-releases/${id}`, { method: 'PUT', body: JSON.stringify(row) }),
+  deleteOsRelease: (id: string) => request<{ ok: boolean }>(`/admin/os-releases/${id}`, { method: 'DELETE' }),
+
+  softwareVersions: () => request<SoftwareVersionRow[]>('/admin/software-versions'),
+  createSoftwareVersion: (row: SoftwareVersionRow) => request<SoftwareVersionRow>('/admin/software-versions', jsonBody(row)),
+  updateSoftwareVersion: (id: string, row: SoftwareVersionRow) => request<SoftwareVersionRow>(`/admin/software-versions/${id}`, { method: 'PUT', body: JSON.stringify(row) }),
+  deleteSoftwareVersion: (id: string) => request<{ ok: boolean }>(`/admin/software-versions/${id}`, { method: 'DELETE' }),
+
+  packs: () => request<Array<{ id: string; code: string; name: string; description?: string; enabled: boolean }>>('/admin/packs'),
+  togglePack: (id: string, enabled: boolean) => request<{ ok: boolean }>(`/admin/packs/${id}/enabled?enabled=${enabled}`, { method: 'PUT' }),
+  scripts: (packCode: string) => request<ScriptRow[]>(`/admin/scripts?packCode=${encodeURIComponent(packCode)}`),
+  createScript: (row: ScriptRow & { packCode: string; published: boolean }) => request<{ id: string }>('/admin/scripts', jsonBody(row)),
+
+  resolveTest: (data: { osFamily: string; osVersion: string; arch: string; packCode: string }) =>
+    request<unknown>('/admin/resolve/test', jsonBody(data)),
+  auditLogs: () => request<AuditRow[]>('/admin/audit-logs?size=100')
+};
